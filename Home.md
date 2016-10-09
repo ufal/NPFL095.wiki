@@ -1,3 +1,8 @@
+**Modern Methods in Computational Linguistics** NPFL095
+
+see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits)
+
+Tuesdays 15:40, S1
 
 ## Autumn&Winter 2016/2017, preliminary schedule
 
