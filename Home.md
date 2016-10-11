@@ -16,7 +16,7 @@ Oct 25 |  | Michael Collins: [Discriminative Training Methods for Hidden Markov 
 Nov 1  |  | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy Markov Models for Information Extraction and Segmentation](http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf), Conference on Machine Learning 2000, [slides](http://courses.ischool.berkeley.edu/i290-dm/s11/SECURE/gidofalvi.pdf) |
 <del>Nov 8</del> | --- | no RG (Dean's day)|
 Nov 15 |  | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. |
-Nov 22 |  | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 |
+Nov 22 | Karolína Burešová | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 |
 Nov 29  |  | |
 Dec 6  |  | |
 Dec 13 |  | |
