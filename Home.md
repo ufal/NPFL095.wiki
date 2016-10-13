@@ -17,6 +17,6 @@ Nov 1  |  | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy M
 <del>Nov 8</del> | --- | no RG (Dean's day)|
 Nov 15 | Vladan Glončák | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. |
 Nov 22 | Karolína Burešová | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 |
-Nov 29  |  | |
+Nov 29 | Lucia Bečvarová | |
 Dec 6  |  | |
 Dec 13 |  | |
