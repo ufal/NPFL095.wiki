@@ -17,3 +17,5 @@ Which tag sequence (z<sub>[1:n_1]</sub>) will be selected for this first sentenc
 
 4. Do you think that this task can be parallelized?
 How do you think the performance of tagger presented in the paper will change when you introduce parallelism?
+
+5. Given a linearly separable data set, is there only one solution (hyperplane) that a perceptron model can find?
