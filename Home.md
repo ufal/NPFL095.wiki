@@ -1,6 +1,7 @@
 **Modern Methods in Computational Linguistics** NPFL095
 
-see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits)
+see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits),
+subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)
 
 Tuesdays 15:40, S1
 
