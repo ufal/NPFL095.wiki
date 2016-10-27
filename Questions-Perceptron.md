@@ -11,7 +11,7 @@ Supposing that the best tag sequence won't change, what would be your answer if 
 `a/DT boy/NN saw/VBD a/DT girl/NN with/IN a/DT nice/JJ hat/NN`<br>
 How many features will a tagger from section 2.4 have, when its training is identical to the one from section 2.1?<br>
 (For some reasons, you want to use all 36 tags from Penn Treebank tagset.)<br>
-Which tag sequence (z<sub>[1:n_1]</sub>) will be selected for this first sentence in the first iteration of algorithm?
+Which tag sequence (z<sub>[1:n_1]</sub>) will be selected for this sentence in the first iteration of the algorithm?
 
 3. What is the difference between Maximum-Entropy and the Perceptron model training in the experiments?
 
@@ -19,3 +19,6 @@ Which tag sequence (z<sub>[1:n_1]</sub>) will be selected for this first sentenc
 How do you think the performance of tagger presented in the paper will change when you introduce parallelism?
 
 5. Given a linearly separable data set, is there only one solution (hyperplane) that a perceptron model can find?
+
+6. Given the sentence from question 2, let's expect a tag sequence `NN NN NN NN NN NN NN NN NN` was selected in the first iteration of the algorithm.<br>
+How will the algorithm proceed in the following iterations? How many iterations it will need to obtain the correct tags? How many feature weights with non-zero value it will need?
