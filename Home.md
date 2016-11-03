@@ -16,7 +16,7 @@ Oct 18 | Daniela Bodanská  | Kishore Papineni, Salim Roukos, Todd Ward, and Wei
 Oct 25 | Guanghao You | Michael Collins: [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://ucrel.lancs.ac.uk/acl/W/W02/W02-1001.pdf), EMNLP 2002. [[Questions|Questions-Perceptron]] |
 Nov 1  | Guanghao You | Perceptron cont. [[Questions|Questions-Perceptron]] |
 <del>Nov 8</del> | --- | no RG (Dean's day)|
-Nov 15 | Martin Popel | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy Markov Models for Information Extraction and Segmentation](http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf), Conference on Machine Learning 2000, [slides](http://courses.ischool.berkeley.edu/i290-dm/s11/SECURE/gidofalvi.pdf) |
+Nov 15 | Martin Popel | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy Markov Models for Information Extraction and Segmentation](http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf), Conference on Machine Learning 2000, [slides](http://courses.ischool.berkeley.edu/i290-dm/s11/SECURE/gidofalvi.pdf). [[Questions|Questions-MEMM]]|
 Nov 22 | Vladan Glončák | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. |
 Nov 29 | Karolína Burešová | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 |
 Dec 6  | Lucia Bečvarová | |
