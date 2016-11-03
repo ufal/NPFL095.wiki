@@ -28,3 +28,9 @@ When implementing MEMM you need to define s<sub>0</sub>, i.e. the previous state
 For a given s', t<sub>1</sub>, …, t<sub>m<sub>s'</sub></sub> are the time stamps where the previous state (with time stamp t<sub>i</sub> - 1) is s'. For example, in our training data:<br>
 for s'=N, t<sub>1</sub>=1 (because s<sub>0</sub>=N), t<sub>2</sub>=2 (because s<sub>1</sub>=N) and t<sub>3</sub>=5 (because s<sub>4</sub>=N), i.e. m<sub>s'</sub>=3;<br>
 for s'=V, t<sub>1</sub>=3 (because s<sub>2</sub>=V), t<sub>2</sub>=4 (because s<sub>3</sub>=V), i.e. m<sub>s'</sub>=2.
+
+OPTIONAL (These papers may or may not help you with the questions and to learn more about Maximum Entropy Markov Models):<br>
+http://www.cs.cmu.edu/afs/cs/user/aberger/www/html/tutorial/tutorial.html<br>
+http://www.mit.edu/~6.863/spring2011/jmnew/6.pdf<br>
+http://www.cs.cornell.edu/courses/cs6784/2010sp/lecture/09-McCallumEtAl00.pdf<br>
+http://see.stanford.edu/materials/aimlcs229/cs229-hmm.pdf<br>
