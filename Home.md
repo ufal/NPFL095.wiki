@@ -18,7 +18,7 @@ Nov 1  | Guanghao You | Perceptron cont. [[Questions|Questions-Perceptron]] |
 <del>Nov 8</del> | --- | no RG (Dean's day)|
 Nov 15 | Martin Popel | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy Markov Models for Information Extraction and Segmentation](http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf), Conference on Machine Learning 2000, [slides](http://courses.ischool.berkeley.edu/i290-dm/s11/SECURE/gidofalvi.pdf). [[Questions|Questions-MEMM]], from 16:20 [Den firem](http://careermarket.cz/web/share/dfmi2016/program_DFMI_2016.pdf)|
 Nov 22 | Martin Popel | MEMM cont. |
-Nov 29 | Vladan Glončák | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. |
+Nov 29 | Vladan Glončák | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. [[Questions|CRF-Questions]]|
 Dec 6  | Karolína Burešová | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 |
 Dec 13 | Lucia Bečvarová | |
 Dec 20 | | |
