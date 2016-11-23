@@ -27,8 +27,8 @@ g1: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
 4a) |Y| = ?<br>
 4b) Draw a CRF for the given data!<br>
 4c) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.<br>
-**Hint1:** The alpha-like symbol ∝ means "is directly proportional", i.e. A∝B ⇔ A=k*B & k≠0. See [Wikipedia](http://en.wikipedia.org/wiki/Proportionality_%28mathematics%29#Direct_proportionality).<br>
-**Hint2:** The vertical bar in "y|<sub>v</sub>" does not mean conditional probability, see its definition under Formula 1.<br>
+**Hint:** The alpha-like symbol ∝ means "is directly proportional", i.e. A∝B ⇔ A=k*B & k≠0. See [Wikipedia](http://en.wikipedia.org/wiki/Proportionality_%28mathematics%29#Direct_proportionality).<br>
+The vertical bar in "y|<sub>v</sub>" does not mean conditional probability, see its definition under Formula 1.<br>
 <br>
 4d) (optional) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
-Show, that exp(…) expression in Formula 1 (page 3) and ∏<sub>i=1..n+1</sub>M<sub>i</sub>(y<sub>i-1</sub>,y<sub>i</sub>|x) in formula on page 4 give the same result.
+Show, that the exp(…) expression in Formula 1 (page 3) and ∏<sub>i=1..n+1</sub>M<sub>i</sub>(y<sub>i-1</sub>,y<sub>i</sub>|x) in the formula on page 4 give the same result.
