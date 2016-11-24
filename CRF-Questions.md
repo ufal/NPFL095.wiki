@@ -52,8 +52,8 @@ f2: X<sub>i</sub> = can & (Y<sub>i</sub> = N || Y<sub>i</sub> = V) & Y<sub>i-1</
 g1: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
 <br>
 6a) |Y| = ?<br>
-6b) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.<br><br>
-6c) (optional) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
+6b) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.<br>
+6c) (bonus question) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
 Explain (either in the rigorous math way, or just your own words) why the exp(…) expression 
 <br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
 in Formula 1 (page 3) and 
