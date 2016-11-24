@@ -13,7 +13,7 @@ Is it possible to somehow "generate" this observation in HMM?
 
 2. MEMMs suffer from Label Bias Problem. What about HMMs? Why?
 
-3. Which of the following features are ~~meaningful~~ useful? Why?<br>
+3. Which of the following features are useful? Why?<br>
 3a) X<sub>i</sub> = "can"<br>
 3b) X<sub>i</sub> = "can" & Y<sub>i</sub> = N<br>
 3c) X<sub>i</sub> = "can" & Y<sub>i-1</sub> = N<br>
@@ -22,8 +22,8 @@ Is it possible to somehow "generate" this observation in HMM?
 3f) X<sub>i-2</sub> = "can" & Y<sub>i</sub> = V & Y<sub>i-1</sub> = N<br>
 3g) X<sub>i+3</sub> = "can" & Y<sub>i</sub> = N & Y<sub>i-2</sub> = V<br>
 3h) X<sub>1</sub> = "The" & Y<sub>i-1</sub> = N & Y<sub>i</sub> = N<br>
-~~3i) X<sub>i</sub> has more letters than X<sub>i-1</sub> & Y<sub>i</sub> = N<br>~~
-~~3j) X contains word "dog" & (Y<sub>i</sub> = N || Y<sub>i</sub> = V)<br>~~
+3i) X<sub>i</sub> has more letters than X<sub>i-1</sub> & Y<sub>i</sub> = N<br>
+3j) X contains word "dog" & (Y<sub>i</sub> = N || Y<sub>i</sub> = V)<br>
 
 4. CRFs have been specifically designed to overcome the Label Bias Problem.
 From <it>Figure 2</it> you may observe that the only difference between CRF and MEMM is that the orientation of edges is discarded.
@@ -51,11 +51,10 @@ f1: X<sub>i</sub> = can & Y<sub>i</sub> = V && (Y<sub>i-1</sub> = N || Y<sub>i-1
 f2: X<sub>i</sub> = can & (Y<sub>i</sub> = N || Y<sub>i</sub> = V) & Y<sub>i-1</sub> = N<br>
 g1: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
 <br>
-4a) |Y| = ?<br>
-~~4b) Draw a CRF for the given data!<br>~~
-~~4c) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.~~<br><br>
-4d) ~~(optional)~~ Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
-~~Show, that~~ Explain (either in the rigorous math way, or just your own words) why the exp(…) expression 
+6a) |Y| = ?<br>
+6b) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.<br><br>
+6c) (optional) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
+Explain (either in the rigorous math way, or just your own words) why the exp(…) expression 
 <br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
 in Formula 1 (page 3) and 
 <br><div align="center"><img src="http://mathurl.com/grdfp34.png"></div><br>
