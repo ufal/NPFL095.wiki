@@ -1,15 +1,15 @@
 # Conditional Random Fields - Questions
 
-~~1. Definition of CRF in Section 3 contains a formula with a shortcut notation: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v)<br>
-1a) Try to rewrite this general formula using some more clear notation (or explain it in your words).<br>
-1b) Rewrite the formula for the chain-structured case of CRF.<br>
-**Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).~~
+1. Make sure that you understand shortcut notation: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v) in the definition of CRF in Section 3<br>
+What is the probability P(Y<sub>i-1</sub>|X<sub>i-1</sub>,Y<sub>i+1</sub>) for the CRF in the Figure 2 (page 4)? <br>
+**Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).
 
-1. Consider the example sentence from the previous <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">lecture</a>. 
-`he/N can/V can/V a/N can/N`
-HMM is generative model, which means it generates the sentence. What about observation b<sub>3</sub>?
-<div style="text-align:center">b3 = current word is “a” and next word is “can”</div>
-Is it possible to somehow "generate" this observation in HMM?
+1. Consider the example sentence from the previous <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">lecture</a>:  
+`he/N can/V can/V a/N can/N`<br>
+HMM is a generative model, which means it "generates" the tags, meaning that it models join probability P(o,s).
+<br>Consider the observation b<sub>3</sub> from <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">last lecture</a>?
+<div style="text-align:center">b<sub>3</sub> = current word is “a” and next word is “can”</div>
+Is there any way to employ such observation in HMM (meaning that if observation b<sub>3</sub> is true it will influence the tag prediction)?
 
 2. MEMMs suffer from Label Bias Problem. What about HMMs? Why?
 
@@ -38,7 +38,7 @@ Let us now recall the formula used in MMEM.
 The first formula predicts the probability of the tag sequence, while the second one predicts only probability of one tag, given the word and previous tag. <br>
 Suppose that MEMM is given observation sequence o<sub>1</sub>,  o<sub>2</sub>, ...  o<sub>n</sub>. Using the formula above write down formula for the probability of the whole tag sequence, that is 
 <br>
-<div align="center"><img src="http://mathurl.com/gvjpdgf.png"></div>
+<div align="center"><img src="http://mathurl.com/z96tgl4.png"></div>
 <br>
 **Hint:** It is simple. Just use the formula from the <a href="http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf">previous paper</a> written above. <br> If s = s<sub>i</sub> then s' = s<sub>?</sub>
 
@@ -52,11 +52,13 @@ f2: X<sub>i</sub> = can & (Y<sub>i</sub> = N || Y<sub>i</sub> = V) & Y<sub>i-1</
 g1: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
 <br>
 6a) |Y| = ?<br>
-6b) Simplify (as much as possible) the exp(…) expression in Formula 1, given the above definitions of f1, f2 and g1.<br>
-6c) (bonus question) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
-Explain (either in the rigorous math way, or just your own words) why the exp(…) expression 
+6b) Simplify (as much as possible) the 
 <br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
-in Formula 1 (page 3) and 
+expression in Formula 1, given the above definitions of f1, f2 and g1.<br>
+6c) (bonus question) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
+Explain (either in the rigorous math way, or just your own words) why the 
+<br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
+expression in Formula 1 (page 3) and 
 <br><div align="center"><img src="http://mathurl.com/grdfp34.png"></div><br>
 (numerator in the formula on page 4) give the same result.
 <br><br>
