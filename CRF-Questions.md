@@ -1,15 +1,20 @@
 # Conditional Random Fields - Questions
 
-1. Make sure that you understand shortcut notation: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v) in the definition of CRF in Section 3<br>
-What is the probability P(Y<sub>i-1</sub>|X<sub>i-1</sub>,Y<sub>i+1</sub>) for the CRF in the Figure 2 (page 4)? <br>
-**Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).
-
-1. Consider the example sentence from the previous <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">lecture</a>:  
+1. (motivational) Consider the example sentence from the previous <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">lecture</a>:  
 `he/N can/V can/V a/N can/N`<br>
 HMM is a generative model, which means it "generates" the tags, meaning that it models join probability P(o,s).
 <br>Consider the observation b<sub>3</sub> from <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">last lecture</a>?
 <div style="text-align:center">b<sub>3</sub> = current word is “a” and next word is “can”</div>
-Is there any way to employ such observation in HMM (meaning that if observation b<sub>3</sub> is true it will influence the tag prediction)?
+Is there any way to employ such observation in HMM (meaning that if observation b<sub>3</sub> is true it will influence the tag prediction) without changing the states (i.e. tags)?
+
+1. Make sure that you understand shortcut notation: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v) in the definition of CRF in Section 3<br>
+Compare the definition, Figure 2 on page 4 and the Figure below. <br>
+<div align="center"><img src="https://s17.postimg.org/ify2b0d3j/crf.png"></div>
+Which of those Figures corresponds with the definition?<br>What is missing in Figure 2 in the paper?
+<br><br>
+Suppose the CRF above (there are only those 3 Ys).<br>
+What is the probability P(Y<sub>i-1</sub>|X,Y<sub>i+1</sub>) for the CRF in Figure 2 (page 4)? <br>
+**Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).
 
 2. MEMMs suffer from Label Bias Problem. What about HMMs? Why?
 
@@ -30,16 +35,13 @@ From <it>Figure 2</it> you may observe that the only difference between CRF and 
 The paper states that "CRFs use the observation-dependent normalization Z(x) for conditional distributions" which is then later described as <img src="http://mathurl.com/zgzzzuh.png"> and then the notation is not used in the formula below (just to add more confusion to the paper).
 <br>
 <div align="center"><img src="http://mathurl.com/zvb4ysa.png"></div>
-<br>
 Let us now recall the formula used in MMEM.
 <br>
 <div align="center"><img src="http://mathurl.com/z42ko9q.png"></div>
-<br>
 The first formula predicts the probability of the tag sequence, while the second one predicts only probability of one tag, given the word and previous tag. <br>
 Suppose that MEMM is given observation sequence o<sub>1</sub>,  o<sub>2</sub>, ...  o<sub>n</sub>. Using the formula above write down formula for the probability of the whole tag sequence, that is 
 <br>
 <div align="center"><img src="http://mathurl.com/z96tgl4.png"></div>
-<br>
 **Hint:** It is simple. Just use the formula from the <a href="http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf">previous paper</a> written above. <br> If s = s<sub>i</sub> then s' = s<sub>?</sub>
 
 5. Compare your formula from the 4th question and the formula from the paper (the first formula in the 4th question). <br>
@@ -47,14 +49,14 @@ What is the main difference?<br>
 <br>**Hint:** Notation is different but note that the numerators are quite similar.
 
 4. Let's suppose that we have a CRF for the data "he/N can/V can/V a/N can/N" and these features:<br>
-f1: X<sub>i</sub> = can & Y<sub>i</sub> = V && (Y<sub>i-1</sub> = N || Y<sub>i-1</sub> = V)<br>
-f2: X<sub>i</sub> = can & (Y<sub>i</sub> = N || Y<sub>i</sub> = V) & Y<sub>i-1</sub> = N<br>
-g1: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
+f<sub>1</sub>: X<sub>i</sub> = can & Y<sub>i</sub> = V && (Y<sub>i-1</sub> = N || Y<sub>i-1</sub> = V)<br>
+f<sub>2</sub>: X<sub>i</sub> = can & (Y<sub>i</sub> = N || Y<sub>i</sub> = V) & Y<sub>i-1</sub> = N<br>
+g<sub>1</sub>: X<sub>i</sub> = he & Y<sub>i</sub> = N<br>
 <br>
 6a) |Y| = ?<br>
 6b) Simplify (as much as possible) the 
 <br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
-expression in Formula 1, given the above definitions of f1, f2 and g1.<br>
+expression in Formula 1, given the above definitions of f<sub>1</sub>, f<sub>2</sub> and g<sub>1</sub>.<br><br>
 6c) (bonus question) Let's suppose, that λ<sub>1</sub>=1, λ<sub>2</sub>=1, μ<sub>1</sub>=1.<br>
 Explain (either in the rigorous math way, or just your own words) why the 
 <br><div align="center"><img src="http://mathurl.com/jscyj6z.png"></div><br>
