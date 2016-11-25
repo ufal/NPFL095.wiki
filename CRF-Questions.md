@@ -28,7 +28,7 @@ What is the probability P(Y<sub>i-1</sub>|X, Y<sub>i</sub>, Y<sub>i+1</sub>) for
 3g) X<sub>i+3</sub> = "can" & Y<sub>i</sub> = N & Y<sub>i-2</sub> = V<br>
 3h) X<sub>1</sub> = "The" & Y<sub>i-1</sub> = N & Y<sub>i</sub> = N<br>
 3i) X<sub>i</sub> has more letters than X<sub>i-1</sub> & Y<sub>i</sub> = N<br>
-3j) X contains word "dog" & (Y<sub>i</sub> = N || Y<sub>i</sub> = V)<br>
+3j) X contains word "dog" & (Y<sub>i</sub> = N or Y<sub>i</sub> = V)<br>
 
 4. CRFs have been specifically designed to overcome the Label Bias Problem.
 From <it>Figure 2</it> you may observe that the only difference between CRF and MEMM is that the orientation of edges is discarded.
