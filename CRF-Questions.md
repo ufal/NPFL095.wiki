@@ -2,7 +2,7 @@
 
 1. (motivational) Consider the example sentence from the previous <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">lecture</a>:  
 `he/N can/V can/V a/N can/N`<br>
-HMM is a generative model, which means it "generates" the tags, meaning that it models join probability P(o,s).
+HMM is a generative model, meaning that it models the join probability P(o,s), so it can generate the most probable tag sequence.
 <br>Consider the observation b<sub>3</sub> from <a href="https://github.com/ufal/NPFL095/wiki/Questions-MEMM">last lecture</a>?
 <div style="text-align:center">b<sub>3</sub> = current word is “a” and next word is “can”</div>
 Is there any way to employ such observation in HMM (meaning that if observation b<sub>3</sub> is true it will influence the tag prediction) without changing the states (i.e. tags)?
