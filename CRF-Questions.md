@@ -13,7 +13,7 @@ Compare the definition, Figure 2 on page 4 and the Figure below. <br>
 Which of those Figures corresponds with the definition?<br>What is missing in Figure 2 in the paper?
 <br><br>
 Suppose the CRF above (there are only those 3 Ys).<br>
-What is the probability P(Y<sub>i-1</sub>|X,Y<sub>i+1</sub>) for the CRF in Figure 2 (page 4)? <br>
+What is the probability P(Y<sub>i-1</sub>|X, Y<sub>i</sub>, Y<sub>i+1</sub>) for the CRF in Figure above? <br><br>
 **Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).
 
 2. MEMMs suffer from Label Bias Problem. What about HMMs? Why?
