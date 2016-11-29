@@ -7,13 +7,13 @@ HMM is a generative model, meaning that it models the join probability P(o,s), s
 <div style="text-align:center">b<sub>3</sub> = current word is “a” and next word is “can”</div>
 Is there any way to employ such observation in HMM (meaning that if observation b<sub>3</sub> is true it will influence the tag prediction) without changing the states (i.e. tags)?
 
-2. Make sure that you understand shortcut notation: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v) in the definition of CRF in Section 3<br>
+2. Make sure that you understand *shortcut notation*: P(Y<sub>v</sub>|X,Y<sub>w</sub>,w~v) in the definition of CRF in Section 3<br>
 Compare the definition, Figure 2 on page 4 and the Figure below. <br>
 <div align="center"><img src="https://s17.postimg.org/ify2b0d3j/crf.png"></div>
 Which of those Figures corresponds with the definition?<br>What is missing in Figure 2 in the paper?
 <br><br>
 Suppose the CRF above (there are only those 3 Ys).<br>
-What is the probability P(Y<sub>i-1</sub>|X, Y<sub>i</sub>, Y<sub>i+1</sub>) for the CRF in Figure above? <br><br>
+Express the probability P(Y<sub>i-1</sub>|X, Y<sub>i</sub>, Y<sub>i+1</sub>) for the CRF in Figure above (use the definition). <br><br>
 **Hint:** If you don't understand the shortcut notation, just ignore it and use your intuition (vertices connected by edges are not independent).
 
 3. MEMMs suffer from Label Bias Problem. What about HMMs? Why?
