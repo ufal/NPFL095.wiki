@@ -24,9 +24,9 @@ Let's have an input projection matrix IN with dimension V*D, where D=3, IN =
 ```
 Let's have an output projection matrix OUT, |OUT|=D*V, OUT=<br>
 ```  
-ln(4)  0      ln(2)   ln(3)  
-ln(8)  0     -ln(8) -ln(3)  
-ln(8)  ln(4)  ln(8)  ln(3)  
+ln(4)  0       ln(2)   ln(3)  
+ln(8)  0      -ln(8)  -ln(3)  
+ln(8)  ln(4)   ln(8)   ln(3)  
 ```  
 where `ln` is the natural logarithm, ln(x)=log<sub>e</sub>(x).<br>
 Let's use CBOW and Skip-gram with matrices IN and OUT.
