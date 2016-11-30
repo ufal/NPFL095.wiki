@@ -30,14 +30,16 @@ ln(8)  ln(5)  ln(4)  ln(3)
 ```  
 where `ln` is the natural logarithm, ln(x)=log<sub>e</sub>(x).<br>
 Let's use CBOW and Skip-gram with matrices IN and OUT.
-IN is used with the linear activation function, OUT is used with softmax (full, not hierarchical).<br>
-**Hint**: softmax(a,b,c)=(exp(a)/Z, exp(b)/Z, exp(c)/Z), where Z=exp(a)+exp(b)+exp(c).<br>
-**Hint**: the values of IN and OUT are chosen so you can compute the answers just with pen and paper (without calculator/computer).
+IN is used with the linear activation function, OUT is used with softmax (full, not hierarchical).
 
 3a) Compute the values of the hidden layer and output layer of CBOW, when applied to w2 with context of one previous and one following word (N=2).<br>
 Compute P(w2|w1,w3).<br>
 3b) Compute the values of the hidden layer and output vectors of Skip-gram with C=1, when applied to w2.<br>
 Compute P(w1|w2) and P(w3|w2).
+
+**Hint**: softmax(a,b,c)=(exp(a)/Z, exp(b)/Z, exp(c)/Z), where Z=exp(a)+exp(b)+exp(c).<br>
+**Hint**: the values of IN and OUT are chosen so you can compute the answers just with pen and paper (without calculator/computer).<br>
+**Hint**: be careful about the different ordering of words in the vocabulary V and sentence s: V=(v1,v2,v3,v4)=(w2,w1,v3,w3).
 
 `4`. One nice property of word vectors is that they are, in a sense, additive.
 Computing vector("Czech") + vector("currency") tends to give you something
@@ -45,6 +47,6 @@ which is both Czech and a currency.
 However, the meaning of phrases like "heavy rain", "kick the bucket", "New York Times" or "Toronto Maple Leafs" is not compositional,
 i.e. it is not a combination of meanings of the individual words.
 How would you cope with that?<br>
-Bonus: check the Nearest words form at http://bionlp-www.utu.fi/wv_demo/ for multi-word expresions (MWE) like swan_song or red_herring.
+Bonus: check the Nearest words form at http://bionlp-www.utu.fi/wv_demo/ for multi-word expressions (MWE) like swan_song or red_herring.
 Try to find one more non-compositional MWE and one compositional MWE present in this demo's vocabulary.
 Guess how these MWEs were selected and/or suggest what would be your approach.
