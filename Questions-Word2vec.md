@@ -17,7 +17,7 @@ w3 = (0, 0, 0, 1)
 ```
 Let's have an input projection matrix IN with dimension V*D, where D=3, IN =
 ```
-0.0   0.1  -0.2
+2.0   0.5  -0.5
 0.2  -0.5   0.3
 0.1  -0.1   0.4
 0.8   0.5  -0.3
