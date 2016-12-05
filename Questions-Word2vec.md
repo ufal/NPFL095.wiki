@@ -1,7 +1,7 @@
 # Questions Word2vec
 
 1. Table 1 gives an overview of relationship types used in evaluation.<br/>
-Would you expect to find the pair (_kind_, _mean_) in the "Opposite" type? Why? Who not?
+Would you expect to find the pair (_kind_, _mean_) in the "Opposite" type? Why? Why not?
 
 2. Which word would you expect to be the closest to the result of calculation
 vector("asymmetric") - vector("disrespectful") + vector("respectful")?<br>
