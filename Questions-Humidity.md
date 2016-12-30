@@ -1,6 +1,5 @@
 # Questions - The role of language contact in creating correlations between humidity and tone
 
-Work in progress - the questions still may change.
 [This paper](https://doi.org/10.1093/jole/lzv012) is a reaction to [Everett et al., 2015](https://www.researchgate.net/profile/Sean_Roberts4/publication/271223871_Climate_vocal_folds_and_tonal_languages_Connecting_the_physiological_and_geographic_dots/links/54ec33cb0cf2a03051957f1a.pdf).
 
 1. How many languages are there in the world? How many are tonal (with simple or complex tones)? How many tones can a language have?  
