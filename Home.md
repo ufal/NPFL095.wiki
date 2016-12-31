@@ -21,5 +21,5 @@ Nov 22 | Martin Popel | MEMM cont. |
 Nov 29 | Vladan Glončák | John Lafferty, Andrew McCallum, Fernando Pereira: [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](http://www.cs.utah.edu/~piyush/teaching/crf.pdf), 2001. [[Questions|CRF-Questions]]|
 Dec 6  | Karolína Burešová | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [[Questions|Questions-Word2vec]] |
 Dec 13 | Lucia Bečvarová | Michael Curtotti, Eric Mccreath: [Corpus Based Classification of Text in Australian Contracts](https://openresearch-repository.anu.edu.au/bitstream/10440/1263/1/Curtotti_Corpus2010.pdf), 2010 [[Questions|Questions-Contracts]] |
-Jan 3 | Jesse Peacock | Jeremy Collins: [The role of language contact in creating correlations between humidity and tone](https://doi.org/10.1093/jole/lzv012), Journal of Language Evolution (2016) [[Questions|Questions-Humidity]] |
-Jan 10 | | |
+Jan 3 | | class cancelled |
+Jan 10 | Jesse Peacock | Jeremy Collins: [The role of language contact in creating correlations between humidity and tone](https://doi.org/10.1093/jole/lzv012), Journal of Language Evolution (2016) [[Questions|Questions-Humidity]] |
