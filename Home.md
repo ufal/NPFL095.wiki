@@ -3,10 +3,13 @@
 see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits),
 subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)
 
+## Autumn&Winter 2017/2018
+
+I have reserved S1 for Tuesday 15:40, but if enough students are interested, we can choose a different term. [Vote here](https://beta.doodle.com/poll/vhur9p5v8xmpt9vh).
+
+
+## Autumn&Winter 2016/2017
 Tuesdays 15:40, S1
-
-## Autumn&Winter 2016/2017, preliminary schedule
-
 
 date   | **speaker**               | **paper** |
 -------|---------------------------|-----------|
