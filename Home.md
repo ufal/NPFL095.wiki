@@ -6,6 +6,7 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 ## Autumn&Winter 2017/2018
 
 I have reserved S1 for Tuesday 15:40, but if enough students are interested, we can choose a different term. [Vote here](https://beta.doodle.com/poll/vhur9p5v8xmpt9vh).
+Let's meet at 18:00 in S4 on Tuesday 10.10. and decide whether to start regularly at 18:15 or 19:00.
 
 
 ## Autumn&Winter 2016/2017
