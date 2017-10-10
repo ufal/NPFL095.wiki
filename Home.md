@@ -12,8 +12,8 @@ date   | **speaker**      | **paper** |
 -------|------------------|-----------|
 Oct 10 |                  | startup meeting |
 Oct 17 | Martin Popel     | Kevin Knight, Beáta Megyesi and Christiane Schaefer: [The Copiale Cipher](http://www.isi.edu/natural-language/people/copiale-11.pdf), BUCC 2011, you can watch a [trailer](https://www.youtube.com/watch?v=Eam0Tk-1FyI) |
-Oct 24 |                  |  |
-Oct 31 |                  |  |
+Oct 24 |                  | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [[Questions|Questions-BLEU]] |
+Oct 31 |                  | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [[Questions|Questions-Word2vec]] |
 Nov 7  |                  |  |
 Nov 14 |                  |  |
 Nov 21 |                  |  |
