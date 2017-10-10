@@ -8,6 +8,20 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 I have reserved S1 for Tuesday 15:40, but if enough students are interested, we can choose a different term. [Vote here](https://beta.doodle.com/poll/vhur9p5v8xmpt9vh).
 Let's meet at 18:00 in S4 on Tuesday 10.10. and decide whether to start regularly at 18:15 or 19:00.
 
+date   | **speaker**      | **paper** |
+-------|------------------|-----------|
+Oct 10 |                  | startup meeting |
+Oct 17 | Martin Popel     | Kevin Knight, Beáta Megyesi and Christiane Schaefer: [The Copiale Cipher](http://www.isi.edu/natural-language/people/copiale-11.pdf), BUCC 2011, you can watch a [trailer](https://www.youtube.com/watch?v=Eam0Tk-1FyI) |
+Oct 24 |                  |  |
+Oct 31 |                  |  |
+Nov 7  |                  |  |
+Nov 14 |                  |  |
+Nov 21 |                  |  |
+Nov 28 |                  |  |
+Dec 5  |                  |  |
+Dec 12 |                  |  |
+Dec 19 |                  |  |
+
 
 ## Autumn&Winter 2016/2017
 Tuesdays 15:40, S1
