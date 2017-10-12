@@ -5,7 +5,7 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 
 ## Autumn&Winter 2017/2018
 
-Tuesday 19:00-20:30 in S1.
+Tuesday 19:00-20:30 in S4.
 
 date   | **speaker**      | **paper** |
 -------|------------------|-----------|
