@@ -30,6 +30,6 @@ Dec 19 |                  |  |
 * add your suggestions here...
 
 ### Topic XY
-* add your suggestions here...
+* End-to-End Memory Networks https://arxiv.org/abs/1503.08895
 
 See also papers covered in [[Past semesters]].
