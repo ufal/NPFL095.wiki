@@ -14,7 +14,7 @@ Oct 17 | Martin Popel     | Kevin Knight, Beáta Megyesi and Christiane Schaefer
 Oct 24 | Thuong-Hai Pham  | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
 Oct 31 | Oneka Jauregi    | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
 Nov 7  | Adedayo Oluokun                  |  |
-Nov 14 |                  |  |
+Nov 14 | Shadasha Williams                 |  |
 Nov 21 |                  |  |
 Nov 28 |                  |  |
 Dec 5  |                  |  |
