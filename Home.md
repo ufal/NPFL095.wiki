@@ -24,12 +24,13 @@ Dec 19 |                  |  |
 ## Papers suggestions
 
 ### NMT
-* Bahdanau et al: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
+* Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
+* Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909)
+
+### NN
+* End-to-End Memory Networks https://arxiv.org/abs/1503.08895
 
 ### Dependency parsing and Universal Dependencies
 * add your suggestions here...
 
-### Topic XY
-* End-to-End Memory Networks https://arxiv.org/abs/1503.08895
-
-See also papers covered in [[Past semesters]].
+See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
