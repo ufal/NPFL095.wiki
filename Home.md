@@ -29,8 +29,12 @@ Dec 19 |                  |  |
 
 ### NN
 * End-to-End Memory Networks https://arxiv.org/abs/1503.08895
+* Goodfellow I. et al.: [Generative Adversarial Networks]
+(https://arxiv.org/pdf/1406.2661.pdf)
 
 ### Dependency parsing and Universal Dependencies
 * add your suggestions here...
+* Ammar, W- et. al.: [Many Languages, One Parser]
+(https://arxiv.org/pdf/1602.01595.pdf)
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
