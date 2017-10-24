@@ -21,7 +21,7 @@ Machine translation:<br>
 _cat is cat_<br>
 _Reading group is my nightmare_
 
-Compute **BLEU** and **BP** of the machine translation compared to the two references.
+Compute **BLEU** and **BP** (for the whole corpus) of the machine translation compared to the two references.
 Use the standard BLEU definition, i.e. _case insensitive_, _N=4_, _w_n=1/4_, _log(x)_ is the natural logarithm (_ln(x)_).
 
 4) We computed a BLEU score for a given test set with three reference translations.
