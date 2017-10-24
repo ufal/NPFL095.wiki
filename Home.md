@@ -16,7 +16,7 @@ Oct 31 | Oneka Jauregi    | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean:
 Nov 7  | Adedayo Oluokun                  |Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909)  |
 Nov 14 | Shadasha Williams                 | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473) |
 Nov 21 |                  |  |
-Nov 28 |                  |  |
+Nov 28 | Ronald Cardenas  |  |
 Dec 5  |                  |  |
 Dec 12 |                  |  |
 Dec 19 |                  |  |
