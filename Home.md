@@ -34,5 +34,6 @@ Dec 19 |                  |  |
 ### Dependency parsing and Universal Dependencies
 * add your suggestions here...
 * Ammar, W- et. al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf)
+* Rasooli, M. and Collins, M.: [Cross-Lingual Syntactic Transfer with Limited Resources](https://arxiv.org/pdf/1610.06227v1.pdf)
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
