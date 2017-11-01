@@ -13,8 +13,8 @@ Oct 10 |                   | startup meeting |
 Oct 17 | Martin Popel      | Kevin Knight, Beáta Megyesi and Christiane Schaefer: [The Copiale Cipher](http://www.isi.edu/natural-language/people/copiale-11.pdf), BUCC 2011, you can watch a [trailer](https://www.youtube.com/watch?v=Eam0Tk-1FyI) |
 Oct 24 | Thuong-Hai Pham   | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
 Oct 31 | Oneka Jauregi     | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
-Nov 7  | Adedayo Oluokun   | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909). [Questions](Questions-NMT-Subword-Units)|
-Nov 14 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473) |
+Nov 7  | Adedayo Oluokun   | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
+Nov 14 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473), 2014 |
 Nov 21 | Shadasha Williams | Bahdanau et al. (cont.) |
 Nov 28 | Ronald Cardenas   |  |
 Dec 5  |                   |  |
@@ -22,17 +22,14 @@ Dec 12 |                   |  |
 Dec 19 |                   |  |
 
 ## Papers suggestions
-
-### NMT
-* Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
-* Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909)
+add your suggestions here:
 
 ### NN
 * End-to-End Memory Networks https://arxiv.org/abs/1503.08895
 * Goodfellow I. et al.: [Generative Adversarial Networks](https://arxiv.org/pdf/1406.2661.pdf)
 
 ### Dependency parsing and Universal Dependencies
-* add your suggestions here...
+
 * Ammar, W- et. al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf)
 * Rasooli, M. and Collins, M.: [Cross-Lingual Syntactic Transfer with Limited Resources](https://arxiv.org/pdf/1610.06227v1.pdf)
 
