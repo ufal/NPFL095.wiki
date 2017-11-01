@@ -25,10 +25,9 @@
 5. Bonus: In Figure 2, can you explain the drop in unigram F1 of BPE-J90k, C2-50k and C2-200/500k around rank 
    400k?
 
+   What are your answers? (You can answer "I don't know")
 
-What are your answers? (You can answer "I don't know")
 
-
-Do you think we should add these two questions or just one of them?
-(I.e. do you think they push us to better understand the issue and/or initiate a discussion,
-without requiring us to spend too much time with answering?)
+   Do you think we should add these two questions or just one of them?
+   (I.e. do you think they push us to better understand the issue and/or initiate a discussion,
+   without requiring us to spend too much time with answering?)
