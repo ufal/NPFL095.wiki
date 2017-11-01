@@ -6,19 +6,17 @@
 
    What will be the first two BPE merge operations?
 
-3. What are the advantages and disadvantages of *BPE* (independently applied on source and target language) versus 
-   *joint BPE*.
+3. What are the advantages and disadvantages of *BPE* (independently applied on the source and target language) versus 
+   *joint BPE*?
 
-   Bonus: Can you come up with some arguments not mentioned in the paper?
+   **Bonus**: Can you come up with some arguments not mentioned in the paper?
 
 4. Section 5.1 says
    "For the 50 000 most frequent words, the representation is the same for all neural networks, and all neural 
     networks achieve comparable unigram F1 for this category"
 
     Do really _all_ 50k most frequent German words (according to the training set frequency) have the same 
-    representation in BPE-Joint90k and WDict.
+    representation in BPE-Joint90k and WDict? Why? Can you prove it?
 
-    Why? Can you prove it?
-
-5. Bonus: In Figure 2, can you explain the drop in unigram F1 of BPE-J90k, C2-50k and C2-200/500k around rank 
+5. **Bonus**: In Figure 2, can you explain the drop in unigram F1 of BPE-J90k, C2-50k and C2-200/500k around rank 
    400k?
