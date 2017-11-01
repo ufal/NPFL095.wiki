@@ -2,7 +2,7 @@
 
 2. If you have the following vocabulary
 
-   {'w i n </w>' : 3, 'w i n n e r </w>' : 2, 'o l d e s t </w>':6, 'w i d e s t </w>':1}
+   {'w i n </w>' : 3, 'w i n n e r </w>' : 2, 'o l d e s t </w>': 6, 'w i d e s t </w>': 1}
 
    What will be the first two BPE merge operations?
 
