@@ -15,7 +15,7 @@ Oct 24 | Thuong-Hai Pham   | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-
 Oct 31 | Oneka Jauregi     | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
 Nov 7  | no class          | cancelled because of (false) fire alarm |  
 Nov 14 | Adedayo Oluokun   | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
-Nov 21 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473), 2014 |
+Nov 21 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473), 2014 [Questions](Questions-NMT-Attention)|
 Nov 28 | Shadasha Williams | Bahdanau et al. (cont.) |
 Dec 5  | Ronald Cardenas   |  |
 Dec 12 |                   |  |
