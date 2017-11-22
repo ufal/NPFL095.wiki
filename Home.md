@@ -17,7 +17,7 @@ Nov 7  | no class          | cancelled because of (false) fire alarm |
 Nov 14 | Adedayo Oluokun   | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
 Nov 21 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473), 2014 [Questions](Questions-NMT-Attention)|
 Nov 28 | Shadasha Williams | Bahdanau et al. (cont.) |
-Dec 5  | Ronald Cardenas   |  |
+Dec 5  | Ronald Cardenas   | Ammar, W et. al.: [Many Languages, One Parser](https://pdfs.semanticscholar.org/7365/737ad34c9badcfba8fcf15aba669158237d8.pdf) |
 Dec 12 |                   |  |
 Dec 19 |                   |  |
 
@@ -30,7 +30,7 @@ add your suggestions here:
 
 ### Dependency parsing and Universal Dependencies
 
-* Ammar, W- et. al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf)
+* Ammar, W- et. al.: [Many Languages, One Parser](https://pdfs.semanticscholar.org/7365/737ad34c9badcfba8fcf15aba669158237d8.pdf)
 * Rasooli, M. and Collins, M.: [Cross-Lingual Syntactic Transfer with Limited Resources](https://arxiv.org/pdf/1610.06227v1.pdf)
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
