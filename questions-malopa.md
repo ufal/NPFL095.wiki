@@ -1,4 +1,4 @@
-Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf),2016
+## Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf),2016
 
 Reading section 3.1. is not required. For now, you can think of the S-LSTM as a black box.
 At the beginning of the class we will briefly review Transition-based dependency parsing and -if time allows it- S-LSTM.
