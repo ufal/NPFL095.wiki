@@ -17,9 +17,10 @@ Nov 7  | no class          | cancelled because of (false) fire alarm |
 Nov 14 | Adedayo Oluokun   | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
 Nov 21 | Shadasha Williams | Bahdanau et al.: [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473), 2014 [Questions](Questions-NMT-Attention)|
 Nov 28 | Shadasha Williams | Bahdanau et al. (cont.) |
-Dec 5  | Ronald Cardenas   | Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf),2016. [Questions](questions-malopa) |
+Dec 5  | Ronald Cardenas   | Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf), 2016. [Questions](questions-malopa) |
 Dec 12 | Vinit Ravishankar | Chen & Manning: [A Fast And Accurate Dependency Parser Using Neural Networks](https://cs.stanford.edu/~danqi/papers/emnlp2014.pdf). [Questions](https://github.com/ufal/NPFL095/wiki/Questions---Chen-&-Manning) |
 Dec 19 |                   |  |
+Jan  9 | Rudolf Rosa       | Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf), 2016. |
 
 ## Papers suggestions
 add your suggestions here:
