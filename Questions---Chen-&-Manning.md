@@ -1,7 +1,7 @@
 Questions
 =========
 
-1. Make a sample parse for "I sent him the letter", similar to Figure 1. Relations you can use are {nsubj, root, obj, iobj, det}, ignore punctuation. Here obj means direct object and iobj indirect object.
+1. Make a sample parse for "I sent him the letter", similar to the table in Figure 1 (you don't need to draw the final dependency tree, just describe each step of the parsing process: Transition, Stack, Buffer, A). Relations you can use are {nsubj, root, obj, iobj, det}, ignore punctuation. Here obj means direct object and iobj indirect object.
 
 2. Why is it important for all RIGHT-ARCs associated with an element to occur before a LEFT-ARC?
 
