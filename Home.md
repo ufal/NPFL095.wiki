@@ -20,7 +20,7 @@ Nov 28 | Shadasha Williams | Bahdanau et al. (cont.) |
 Dec 5  | Ronald Cardenas   | Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf), 2016. [Questions](questions-malopa) |
 Dec 12 | Vinit Ravishankar | Chen & Manning: [A Fast And Accurate Dependency Parser Using Neural Networks](https://cs.stanford.edu/~danqi/papers/emnlp2014.pdf), 2014. [Questions](https://github.com/ufal/NPFL095/wiki/Questions---Chen-&-Manning) |
 Dec 19 | Martin Popel      | Popel et al.: [Udapi: Universal API for Universal Dependencies](http://universaldependencies.org/udw17/pdf/UDW12.pdf), 2017. [Questions](Questions-Udapi) |
-Jan  9 | Rudolf Rosa       | Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf), 2016. |
+Jan  9 | Rudolf Rosa       | Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf), 2016. [Questions](Questions-Biaffine-parser) |
 
 ## Papers suggestions
 add your suggestions here:
