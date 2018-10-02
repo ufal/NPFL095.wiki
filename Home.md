@@ -5,12 +5,12 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 
 ## Autumn&Winter 2018/2019
 
-Tuesday 18:10-19:40 in S9.
+It seems there are not enough students (at least 5) enrolled this semester, so the course will be cancelled.
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Oct 2 |                    | startup meeting |
-Oct 9 |                    |  |
+?     |                    |  |
 
 
 ## Papers suggestions
