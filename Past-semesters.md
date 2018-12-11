@@ -27,7 +27,7 @@ Oct  4 |   | startup meeting |
 Oct 11 | Martin Popel | Kevin Knight, Beáta Megyesi and Christiane Schaefer: [The Copiale Cipher](http://www.isi.edu/natural-language/people/copiale-11.pdf), BUCC 2011, you can watch a [trailer](https://www.youtube.com/watch?v=Eam0Tk-1FyI) |
 Oct 18 | Daniela Bodanská  | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
 Oct 25 | Guanghao You | Michael Collins: [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://ucrel.lancs.ac.uk/acl/W/W02/W02-1001.pdf), EMNLP 2002. [Questions](Questions-Perceptron) |
-Nov 1  | Guanghao You | Perceptron cont. [[Questions|Questions-Perceptron]] |
+Nov 1  | Guanghao You | Perceptron cont. [Questions](Questions-Perceptron) |
 <del>Nov 8</del> | --- | no RG (Dean's day)|
 Nov 15 | Martin Popel | Andrew McCallum, Dayne Freitag, Fernando Pereira: [Maximum Entropy Markov Models for Information Extraction and Segmentation](http://www.ai.mit.edu/courses/6.891-nlp/READINGS/maxent.pdf), Conference on Machine Learning 2000, [slides](http://courses.ischool.berkeley.edu/i290-dm/s11/SECURE/gidofalvi.pdf). [Questions](Questions-MEMM), from 16:20 [Den firem](http://careermarket.cz/web/share/dfmi2016/program_DFMI_2016.pdf)|
 Nov 22 | Martin Popel | MEMM cont. |
