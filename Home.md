@@ -3,18 +3,17 @@
 see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits),
 subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)
 
-## Autumn&Winter 2018/2019
+## Autumn&Winter 2019/2020
 
-It seems there are not enough students (at least 5) enrolled this semester, so the course will be cancelled.
-
-date   | **speaker**       | **paper** |
--------|-------------------|-----------|
-Oct 2 |                    | startup meeting |
-?     |                    |  |
+At least 5 enrolled students are needed for the course to be opened.
+Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
 
 ## Papers suggestions
 add your suggestions here:
+
+### BERTology
+* ELMo, BERT, GPT2, XLNet, MASS, RoBERTa,...
 
 ### NN
 * [End-to-End Memory Networks](https://arxiv.org/abs/1503.08895)
