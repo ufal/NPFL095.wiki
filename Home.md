@@ -8,23 +8,41 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 At least 5 enrolled students are needed for the course to be opened.
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 21-23 |                | startup meeting |
+Oct 29-30 | Martin Popel   | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011 |
+?      | ?    | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
+?      | ?    | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
+?      | ?    | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
 
 ## Papers suggestions
 add your suggestions here:
 
 ### BERTology
-* ELMo, BERT, GPT2, XLNet, MASS, RoBERTa,...
+* [ELMo](https://arxiv.org/pdf/1802.05365.pdf) 2018/2
+* [BERT](https://arxiv.org/pdf/1810.04805.pdf) 2018/10
+* [GPT2](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) ([blog1](https://openai.com/blog/better-language-models/), [blog2](https://openai.com/blog/gpt-2-6-month-follow-up/)) 2019/2
+* [MASS](https://arxiv.org/pdf/1905.02450.pdf) 2019/5
+* [XLNet](https://arxiv.org/pdf/1906.08237.pdf) 2019/6
+* [RoBERTa](https://arxiv.org/pdf/1907.11692.pdf) 2019/7
+* AlBERT...
+
 
 ### NN
-* [End-to-End Memory Networks](https://arxiv.org/abs/1503.08895)
+* [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/))
+* [TranformerXL](https://arxiv.org/pdf/1901.02860.pdf) ([blog](https://www.lyrn.ai/2019/01/16/transformer-xl-sota-language-model/))
+* [Why Self-attention?](https://aclweb.org/anthology/D18-1458)
+* [Insertion Transformer](https://arxiv.org/pdf/1902.03249.pdf)
+* [Music Transformer](https://arxiv.org/pdf/1809.04281.pdf)
+* [Sequence-Level Knowledge Distillation](https://arxiv.org/pdf/1606.07947.pdf)
 * Goodfellow I. et al.: [Generative Adversarial Networks](https://arxiv.org/pdf/1406.2661.pdf)
+* [Neural Machine Translation with Byte-Level Subwords](https://arxiv.org/pdf/1909.03341.pdf)
 
 ### Dependency parsing and Universal Dependencies
 
 * Chen and Manning: [A Fast and Accurate Dependency Parser using Neural Networks](http://www.aclweb.org/anthology/D14-1082)
-* Dyer et al.: [Transition-Based Dependency Parsing with Stack Long Short-Term Memory](https://arxiv.org/pdf/1505.08075.pdf)
 * Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf)
 * Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf) ([winner](http://universaldependencies.org/conll17/proceedings/pdf/K17-3002.pdf) of [CoNLL-2017](http://universaldependencies.org/conll17/))
-* Rasooli, M. and Collins, M.: [Cross-Lingual Syntactic Transfer with Limited Resources](https://arxiv.org/pdf/1610.06227v1.pdf)
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
