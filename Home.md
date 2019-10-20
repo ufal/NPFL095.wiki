@@ -10,7 +10,7 @@ Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this cours
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
-Oct 21 |                   | startup meeting |
+Oct 21 |                   | startup meeting at 17:30, western corridor of the 4th floor |
 Oct 28 |                   | no class (Statehood Day) |
 Nov 4  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011 |
 Nov 11 | ?    | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
