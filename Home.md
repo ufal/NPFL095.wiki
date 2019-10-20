@@ -10,11 +10,15 @@ Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this cours
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
-Oct 21-23 |                | startup meeting |
-Oct 29-30 | Martin Popel   | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011 |
-?      | ?    | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
-?      | ?    | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
-?      | ?    | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
+Oct 21 |                   | startup meeting |
+Oct 28 |                   | no class (Statehood Day) |
+Nov 4  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011 |
+Nov 11 | ?    | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
+Nov 25 | ?    | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013 [Questions](questions-word2vec) |
+Dec 2  | ?    | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)|
+Dec 9  | ?    | ? |
+Dec 16 | ?    | ? |
+Jan 6  | ?    | ? |
 
 ## Papers suggestions
 add your suggestions here:
