@@ -2,12 +2,10 @@
 
 see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits),
 subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)
-
-## Autumn&Winter 2019/2020
-
-At least 5 enrolled students are needed for the course to be opened.
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
+## Autumn&Winter 2019/2020
+Monday, from 17:30
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Oct 21 |                   | startup meeting at 17:30, western corridor of the 4th floor |
