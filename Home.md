@@ -6,6 +6,7 @@ Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this cours
 
 ## Autumn&Winter 2019/2020
 Monday, from 17:30
+
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Oct 21 |                   | startup meeting at 17:30, western corridor of the 4th floor |
