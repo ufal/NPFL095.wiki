@@ -5,7 +5,7 @@ subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.c
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
 ## Autumn&Winter 2019/2020
-Monday, from 17:30
+Monday, 17:30-19:00
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
