@@ -10,6 +10,6 @@
 
 5. Is there any difference between the magenta (src) curves in Figure 2a+2b and the LM+MLM curves in Figure 1? Why?
 
-6. Optional: I plan to add one more question about how to compute Mututal Information. Check this wiki page later.
+6. Optional: I plan to add one more question about how to compute Mutual Information. Check this wiki page later.
 
-7. Optional:  What is canonical corelation analysis (CCA or PWCCA)?
+7. Optional:  What is canonical correlation analysis (CCA or PWCCA)?
