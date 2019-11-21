@@ -10,6 +10,13 @@
 
 5. Is there any difference between the magenta (src) curves in Figure 2a+2b and the LM+MLM curves in Figure 1? Why?
 
-6. Optional: I plan to add one more question about how to compute Mutual Information. Check this wiki page later.
+6. Optional: Let's have a toy dataset following the experiments in Figure1, but sampling only 4 tokens and using N=4 clusters (called A,B,C,D):
+
+Input  | A | B | A | C |
+-------|---|---|---|---|
+Layer2 | C | D | C | A |
+Layer3 | A | C | A | C |
+
+Compute MI(In, L2) and MI(In, L3), i.e. the [mutual information](https://en.wikipedia.org/wiki/Mutual_information) between the input token and Layer2/Layer3.
 
 7. Optional:  What is canonical correlation analysis (CCA or PWCCA)?
