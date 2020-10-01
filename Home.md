@@ -1,27 +1,33 @@
 **Modern Methods in Computational Linguistics** NPFL095
 
 see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits),
-subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)
+<del>subscribe to the [npfl095@googlegroups.com mailing list](https://groups.google.com/forum/#!forum/npfl095)</del>
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
-## Autumn&Winter 2019/2020
-Monday, 17:30-19:00
+## Autumn&Winter 2020/2021
+Tuesday, 18:00-19:30, via Zoom
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
-Oct 21 |                   | startup meeting at 17:30, western corridor of the 4th floor |
-Oct 28 |                   | no class (Statehood Day) |
-Nov 4  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
-Nov 11 | Memduh Gokirmak   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec) |
-Nov 25 | Abhishek Agrawal    | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
-Dec 9  | Patrícia Schmidtová    | Wenqiang Lei et al.: [Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures](https://www.aclweb.org/anthology/P18-1133/), 2018. [Questions](questions-sequicity). |
-Jan 6  | Memduh Gokirmak  | [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)) and [Music Transformer](https://arxiv.org/pdf/1809.04281.pdf) |
+Sep 30 |                   | startup meeting at 11:00 |
+Oct 6  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 13 |                   |  |
+Oct 20 |                   |  |
+Oct 27 |                   |  |
+Nov 3  |                   |  |
+Nov 10 |                   |  |
+<del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
+Nov 24 |                   |  |
+Dec 1  |                   |  |
+Dec 8  |                   |  |
+Dec 15 |                   |  |
 
-## Papers suggestions
-add your suggestions here:
+
+
+## Papers suggestions (with questions)
+* Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec)
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
-* Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380.pdf), 2019
 
 ### BERTology
 * [ELMo](https://arxiv.org/pdf/1802.05365.pdf) 2018/2
