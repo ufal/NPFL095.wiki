@@ -1,3 +1,17 @@
+## Autumn&Winter 2019/2020
+Monday, 17:30-19:00
+
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 21 |                   | startup meeting at 17:30, western corridor of the 4th floor |
+Oct 28 |                   | no class (Statehood Day) |
+Nov 4  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Nov 11 | Memduh Gokirmak   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec) |
+Nov 25 | Abhishek Agrawal    | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
+Dec 9  | Patrícia Schmidtová    | Wenqiang Lei et al.: [Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures](https://www.aclweb.org/anthology/P18-1133/), 2018. [Questions](questions-sequicity). |
+Jan 6  | Memduh Gokirmak  | [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)) and [Music Transformer](https://arxiv.org/pdf/1809.04281.pdf) |
+
+
 ## Autumn&Winter 2017/2018
 
 Tuesday 19:00-20:30 in S4.
