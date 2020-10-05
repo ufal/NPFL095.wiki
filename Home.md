@@ -24,10 +24,14 @@ Dec 15 |                   |  |
 
 
 
-## Papers suggestions (with questions)
+## Papers suggestions
 * Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec)
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
+* [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/))
+
+## Papers suggested by students:
+* M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017
 
 ### BERTology
 * [ELMo](https://arxiv.org/pdf/1802.05365.pdf) 2018/2
@@ -40,7 +44,6 @@ Dec 15 |                   |  |
 
 
 ### NN
-* [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/))
 * [TranformerXL](https://arxiv.org/pdf/1901.02860.pdf) ([blog](https://www.lyrn.ai/2019/01/16/transformer-xl-sota-language-model/))
 * [Why Self-attention?](https://aclweb.org/anthology/D18-1458)
 * [Insertion Transformer](https://arxiv.org/pdf/1902.03249.pdf)
