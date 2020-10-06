@@ -5,7 +5,7 @@ see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requ
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
 ## Autumn&Winter 2020/2021
-Tuesday, 18:00-19:30, via Zoom
+Tuesday, 18:00-19:30, via [Zoom](https://cuni-cz.zoom.us/j/3314383701) (ask [me](mailto:popel@ufal.mff.cuni.cz) for the passphrase)
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
