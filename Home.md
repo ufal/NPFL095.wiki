@@ -11,8 +11,8 @@ date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Sep 30 |                   | startup meeting at 11:00 |
 Oct 6  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
-Oct 13 |                   |  |
-Oct 20 |                   |  |
+Oct 13 |                   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec) |
+Oct 20 |                   | [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)) |
 Oct 27 |                   |  |
 Nov 3  |                   |  |
 Nov 10 |                   |  |
@@ -25,10 +25,10 @@ Dec 15 |                   |  |
 
 
 ## Papers suggestions
-* Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec)
+* 
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
-* [Transformer (Attention Is All You Need)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/))
+* 
 
 ## Papers suggested by students
 Add your suggestions here
