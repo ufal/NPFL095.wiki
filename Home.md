@@ -25,10 +25,9 @@ Dec 15 |                   |  |
 
 
 ## Papers suggestions
-* 
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
-* 
+
 
 ## Papers suggested by students
 Add your suggestions here
