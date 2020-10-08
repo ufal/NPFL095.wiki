@@ -15,7 +15,7 @@ Oct 13 |                   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean
 Oct 20 |                   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017. |
 Oct 27 |                   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf) |
 Nov 3  | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpreting Probes with Control Tasks](https://www.aclweb.org/anthology/D19-1275.pdf), EMNLP 2019.|
-Nov 10 |                   |  |
+Nov 10 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017 |
 <del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
 Nov 24 |                   |  |
 Dec 1  |                   |  |
@@ -31,7 +31,7 @@ Dec 15 |                   |  |
 
 ## Papers suggested by students
 Add your suggestions here
-* M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017
+* <del>M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017</del>
 
 ### BERTology
 * [ELMo](https://arxiv.org/pdf/1802.05365.pdf) 2018/2
