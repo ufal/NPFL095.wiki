@@ -17,7 +17,7 @@ Oct 27 |                   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina 
 Nov 3  | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpreting Probes with Control Tasks](https://www.aclweb.org/anthology/D19-1275.pdf), EMNLP 2019.|
 Nov 10 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017 |
 <del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
-Nov 24 |                   |  |
+Nov 24 | Lukáš Kyjánek     | Sebastian Padó et al.: [Predictability of Distributional Semantics in Derivational Word Formation](https://www.aclweb.org/anthology/C16-1122.pdf), COLING 2016. |
 Dec 1  |                   |  |
 Dec 8  |                   |  |
 Dec 15 |                   |  |
