@@ -5,7 +5,7 @@
     * One week before the presentation, write the questions to a dedicated wiki page here and link it from the schedule. Send a reminder email (link to the pdf of the paper and the questions) to all.
 
 * active participation in the discussions, which is conditioned by reading the papers in advance and attending the meetings,
-* sending your answers to me and the presenter by Monday 23:59 (so the presenter can go through all answers before the presentation and focus more on problematic parts).
+* sending your answers to me and the presenter by Monday 23:59 (so the presenter can go through all answers before the presentation and focus more on problematic parts). If you don't need any special formatting or images, you can write the answers directly to into the email, otherwise I prefer pdf.
 * In case of more than three missed meetings or deadlines, additional work (e.g. essays or answers to tricky questions) will be required.
 
 All questions, answers and presented papers must be in English. The presentations are in English by default, but if all present people agree it may be in Czech.
