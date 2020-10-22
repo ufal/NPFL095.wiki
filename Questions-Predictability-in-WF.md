@@ -1,7 +1,7 @@
 # Questions: Predictability of Distributional Semantics in WF
 
 **Hints** before reading the paper:
-* you can skip most of the chapter 4, specifically pages 1291 and 1292;
+* you can skip most of the chapter 4, specifically from page 1291 to the end of chapter 4;
 * [Distributional_Hypothesis](https://aclweb.org/aclwiki/Distributional_Hypothesis) says that words that occur in the same contexts tend to have similar meanings.
 The term *distribution* in the field of Distributional semantics is understood as a distribution of contexts of a given word in a corpus,
 where the *context* is usually defined by a window of N neighboring words.
