@@ -12,7 +12,7 @@ where the *context* is usually defined by a window of N neighboring words.
 
 2. Which method did the authors use for vector representation of words in the prediction models? How many prediction models did the authors train?
 
-3. Calculate the Mean reciprocal rank for the data below. **Hint**: see [Mean reciprocal rank on wikipedia](https://en.wikipedia.org/wiki/Mean_reciprocal_rank)
+3. Calculate the Mean reciprocal rank for the data below. **Hint**: see Mean reciprocal rank on [wikipedia](https://en.wikipedia.org/wiki/Mean_reciprocal_rank).
 
 | word          | ranked results                            |
 | ---           | ---                                       |
