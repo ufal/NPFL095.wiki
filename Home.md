@@ -11,13 +11,13 @@ date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Sep 30 |                   | startup meeting at 11:00 |
 Oct 6  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
-Oct 13 | Anna Eisenreichová| Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](questions-word2vec) |
-Oct 20 | Martin Popel      | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](questions-transformer)|
+Oct 13 | Anna Eisenreichová| Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 20 | Martin Popel      | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Oct 27 | Lukáš Kyjánek     | Sebastian Padó et al.: [Predictability of Distributional Semantics in Derivational Word Formation](https://www.aclweb.org/anthology/C16-1122.pdf), COLING 2016. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Predictability-in-WF) |
-Nov 3  | Saad Obaid        | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](questions-bert)|
-Nov 10 | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpreting Probes with Control Tasks](https://www.aclweb.org/anthology/D19-1275.pdf), EMNLP 2019. [(Questions)](https://github.com/ufal/NPFL095/wiki/Questions-Probing-(Hewitt-&-Liang))|
+Nov 3  | Saad Obaid        | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 10 | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpreting Probes with Control Tasks](https://www.aclweb.org/anthology/D19-1275.pdf), EMNLP 2019. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Probing-(Hewitt-&-Liang))|
 <del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
-Nov 24 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017 |
+Nov 24 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-RGCN) |
 Dec 1  |                   |  |
 Dec 8  |                   |  |
 Dec 15 |                   |  |
