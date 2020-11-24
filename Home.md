@@ -18,15 +18,14 @@ Nov 3  | Saad Obaid        | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina 
 Nov 10 | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpreting Probes with Control Tasks](https://www.aclweb.org/anthology/D19-1275.pdf), EMNLP 2019. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Probing-(Hewitt-&-Liang))|
 <del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
 Nov 24 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-RGCN) |
-Dec 1  |                   |  |
+Dec 1  | Martin Popel      | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units) |
 Dec 8  |                   |  |
-Dec 15 |                   |  |
+Dec 15 | Anna Eisenreichová| a paper about sign language |
 
 
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
-* Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
 
 
 ## Papers suggested by students
