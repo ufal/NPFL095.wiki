@@ -19,7 +19,7 @@ Nov 10 | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpr
 <del>Nov 17</del> | no class | Struggle for Freedom and Democracy Day |
 Nov 24 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-RGCN) |
 Dec 1  | Martin Popel      | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units) |
-Dec 8  |                   |  |
+Dec 8  | Martin Popel      | Ivan Provilkov, Dmitrii Emelianenko, Elena Voita: [BPE-Dropout: Simple and Effective Subword Regularization](https://www.aclweb.org/anthology/2020.acl-main.170.pdf), 2020 |
 Dec 15 | Anna Eisenreichová| a paper about sign language |
 
 
