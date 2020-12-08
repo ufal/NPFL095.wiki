@@ -20,7 +20,7 @@ Nov 10 | Michael Hanna     | John Hewitt and Percy Liang: [Designing and Interpr
 Nov 24 | Ondřej Měkota                  | M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-RGCN) |
 Dec 1  | Martin Popel      | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units) |
 Dec 8  | Martin Popel      | Ivan Provilkov, Dmitrii Emelianenko, Elena Voita: [BPE-Dropout: Simple and Effective Subword Regularization](https://www.aclweb.org/anthology/2020.acl-main.170.pdf), 2020 [Questions](Questions-BPE-Dropout) |
-Dec 15 | Anna Eisenreichová| a paper about sign language |
+Dec 15 | Anna Eisenreichová| Atsuko Koizumi, Hirohiko Sagawa and Masaru Takeuchi: [An Annotated Japanese Sign Language Corpus](http://www.lrec-conf.org/proceedings/lrec2002/pdf/318.pdf), 2002. |
 
 
 
