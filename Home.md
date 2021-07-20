@@ -26,11 +26,10 @@ Dec 15 | Anna Eisenreichová| Atsuko Koizumi, Hirohiko Sagawa and Masaru Takeuch
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
-
+* https://arxiv.org/pdf/2106.06981.pdf
 
 ## Papers suggested by students
 Add your suggestions here
-* <del>M. Schlichtkrull, T. N. Kipf, P. Bloem, R. van den Berg, I. Titov, and M. Welling, [Modeling Relational Data with Graph Convolutional Networks](http://arxiv.org/abs/1703.06103), 2017</del>
 
 ### BERTology
 * [ELMo](https://arxiv.org/pdf/1802.05365.pdf) 2018/2
