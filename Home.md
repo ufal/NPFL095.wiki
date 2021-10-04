@@ -17,7 +17,7 @@ Oct 25 |         | Ashish Vaswani et al.: [Attention Is All You Need (The Transf
 Nov 1  |         | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 8  |         | |
 Nov 15 |         | |
-Nov 22 |         | |
+Nov 22 | Jacobo Del Valle        | |
 Nov 29 |         | |
 Dec 6  |         | |
 Dec 13 |         | |
