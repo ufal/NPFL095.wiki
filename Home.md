@@ -5,7 +5,7 @@ see [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requ
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
 ## Autumn&Winter 2021/2022
-Monday, 14:00-14:30, S10
+Monday, 14:00-15:30, S10
 
 
 date   | **speaker**       | **paper** |
