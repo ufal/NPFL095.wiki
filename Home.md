@@ -18,7 +18,7 @@ Nov 1  | Ekaterina Garanina | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina
 Nov 8  | Kristýna Neumannová        | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 | Bittor Alkain        | |
 Nov 22 | Jacobo Del Valle        | |
-Nov 29 |  Amrita H Nair       | |
+Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20. |
 Dec 6  |         | |
 Dec 13 |         | |
 
