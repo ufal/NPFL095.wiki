@@ -19,7 +19,7 @@ Nov 8  | Kristýna Neumannová        | Kishore Papineni, Salim Roukos, Todd War
 Nov 15 | Bittor Alkain        | |
 Nov 22 | Jacobo Del Valle        | |
 Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20. |
-Dec 6  |         | |
+Dec 6  | Vojtěch Lanz       | |
 Dec 13 |         | |
 
 
