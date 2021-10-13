@@ -20,7 +20,7 @@ Nov 15 | Bittor Alkain        | |
 Nov 22 | Jacobo Del Valle        | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions]() |
 Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20. |
 Dec 6  | Vojtěch Lanz       | |
-Dec 13 |         | |
+Dec 13 | Alexander Slávik | |
 
 
 ## Papers suggestions
