@@ -34,7 +34,7 @@ IN is used with the linear activation function, OUT is used with softmax (full, 
 
 3a) Compute the values of the hidden layer and output layer of CBOW, when applied to w2 with context of one previous and one following word (N=2).<br>
 Compute P(w2|w1,w3).<br>
-3b) Compute the values of the hidden layer and output vectors of Skip-gram with C=1, when applied to w2.<br>
+3b) Compute the values of the hidden layer and output vector of Skip-gram with C=1, when applied to w2.<br>
 Compute P(w1|w2) and P(w3|w2).
 
 **Hint**: softmax(a,b,c)=(exp(a)/Z, exp(b)/Z, exp(c)/Z), where Z=exp(a)+exp(b)+exp(c).<br>
