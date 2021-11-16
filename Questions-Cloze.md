@@ -28,7 +28,9 @@ What is q for the weighted and for the uniform PET?
 Why not training directly on each x in D?
 Why never asking the LM to predict the masked slot?
 
+Two bonus questions
+
 6. The paper shows how PET can be used for Sentiment Analysis (Yelp restaurant rating), Text Classification (AG's News, Yahoo) and Natural Language Inference (MNLI).
 Can it be used also for Question Answering, Next Sentence Prediction (see the BERT paper for definitions) and Summarization? If yes, how?
 
-7. Bonus: PET/iPET leverages knowledge from additional unsupervised data that seems to differ from what a normal MLM learns. What would you suppose PET is learning that an MLM isn't?
+7. PET/iPET leverages knowledge from additional unsupervised data that seems to differ from what a normal MLM learns. What would you suppose PET is learning that an MLM isn't?
