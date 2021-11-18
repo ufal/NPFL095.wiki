@@ -7,15 +7,15 @@ and three models M_p1, M_p2 and M_p3 (fine-tuned on PVPs p1, p2 and p3, respecti
 ```
 M_p1(v1(y0)|P1(x)) = 8
 M_p1(v1(y1)|P1(x)) = 5
-accurracy(p1) = 0.5
+accuracy(p1) = 0.5
 
 M_p2(v2(y0)|P2(x)) = 2 
 M_p2(v2(y1)|P2(x)) = 1
-accurracy(p2) = 0.4
+accuracy(p2) = 0.4
 
 M_p3(v3(y0)|P3(x)) = 20 
 M_p3(v3(y1)|P3(x)) = 30
-accurracy(p3) = 0.1
+accuracy(p3) = 0.1
 ```
 The training set T_C will include a pair (x, q).
 What is q for the weighted and for the uniform PET?
