@@ -18,7 +18,7 @@ Nov 1  | Ekaterina Garanina | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina
 Nov 8  | Kristýna Neumannová        | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 | Bittor Alkain        | Mikel Artetxe, Gorka Labaka, Eneko Agirre, and Kyunghyun Cho: [Unsupervised Neural Machine Translation](https://arxiv.org/pdf/1710.11041.pdf), ICLR 2018. [Questions](Questions-UnsupNMT) |
 Nov 22 | Jacobo Del Valle     | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
-Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20. |
+Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20.  [Questions](Questions-RAKE)|
 Dec 6  | change: room S1 | Anders Søgaard: [Challenges in Trustworthy NLP](https://ufal.mff.cuni.cz/events/challenges-trustworthy-nlp) |
 Dec 13 | Alexander Slávik | |
 Dec 20 | Vojtěch Lanz | |
