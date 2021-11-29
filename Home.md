@@ -19,7 +19,7 @@ Nov 8  | Kristýna Neumannová        | Kishore Papineni, Salim Roukos, Todd War
 Nov 15 | Bittor Alkain        | Mikel Artetxe, Gorka Labaka, Eneko Agirre, and Kyunghyun Cho: [Unsupervised Neural Machine Translation](https://arxiv.org/pdf/1710.11041.pdf), ICLR 2018. [Questions](Questions-UnsupNMT) |
 Nov 22 | Jacobo Del Valle     | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
 Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20.  [Questions](Questions-RAKE)|
-Dec 6  | change: room S1 | Anders Søgaard: [Challenges in Trustworthy NLP](https://ufal.mff.cuni.cz/events/challenges-trustworthy-nlp) |
+Dec 6  | Martin Popel | Popel et al. (2020): [Transforming machine translation: a deep learning system reaches news translation quality comparable to human professionals](https://www.nature.com/articles/s41467-020-18073-9) (available also as a [pdf](https://www.nature.com/articles/s41467-020-18073-9.pdf)). [Questions](Questions-CUBBITT)  |
 Dec 13 | Alexander Slávik | |
 Dec 20 | Vojtěch Lanz | |
 
