@@ -21,7 +21,8 @@ Nov 22 | Jacobo Del Valle     | Timo Schick, Hinrich Schütze: [Exploiting Cloze
 Nov 29 |  Amrita H Nair       |Rose, S., Engel, D., Cramer, N., & Cowley, W. (2010). [Automatic keyword extraction from individual documents](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.657.8134&rep=rep1&type=pdf). Text mining: applications and theory, 1, 1-20.  [Questions](Questions-RAKE)|
 Dec 6  | Martin Popel | Popel et al. (2020): [Transforming machine translation: a deep learning system reaches news translation quality comparable to human professionals](https://www.nature.com/articles/s41467-020-18073-9) (available also as a [pdf](https://www.nature.com/articles/s41467-020-18073-9.pdf)). [Questions](Questions-CUBBITT)  |
 Dec 13 | Alexander Slávik | Wallat, Singh, Anand (2020): [BERTnesia: Investigating the capture and forgetting of knowledge in BERT](https://aclanthology.org/2020.blackboxnlp-1.17/). [Questions](Questions-BERTnesia)  |
-Dec 20 | Vojtěch Lanz | |
+Dec 20 | Vojtěch Lanz | Baevski et al. (2020): [wav2vec 2.0: A Framework for Self-Supervised
+Learning of Speech Representations](https://arxiv.org/pdf/2006.11477.pdf). [Questions](Questions-wav2vec) |
 
 ## Papers suggestions
 * <del>Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)</del>
