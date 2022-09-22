@@ -3,6 +3,8 @@
 See [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits).
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
+[Voting for 2022 time slot](https://www.when2meet.com/?16947402-7m4PB)
+
 See [[Past semesters]]
 
 ## Papers suggestions
