@@ -5,10 +5,9 @@ Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this cours
 
 [Voting for 2022 time slot](https://www.when2meet.com/?16947402-7m4PB)
 
-See [[Past semesters]]
-
 ## Papers suggestions
-* https://arxiv.org/pdf/2106.06981.pdf
+* Krishna et al.: [Downstream Datasets Make Surprisingly Good Pretraining Corpora](https://arxiv.org/pdf/2209.14389.pdf), 2022
+* Weiss, Goldberg, Yahav: [Thinking Like Transformers](https://arxiv.org/pdf/2106.06981.pdf), 2021
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
 * Ivan Provilkov, Dmitrii Emelianenko, Elena Voita: [BPE-Dropout: Simple and Effective Subword Regularization](https://www.aclweb.org/anthology/2020.acl-main.170.pdf), 2020 [Questions](Questions-BPE-Dropout)
 *  Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html).
