@@ -16,7 +16,7 @@ Oct 25 |         | Ashish Vaswani et al.: [Attention Is All You Need (The Transf
 Nov 1  |         | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 |         |  |
-Nov 22 |         |  |
+Nov 22 | Kristina Szabova        |  |
 Nov 29 |         |  |
 Dec 6  |         |  |
 Dec 13 |         |  |
