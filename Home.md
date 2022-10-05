@@ -3,7 +3,26 @@
 See [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits).
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
-[Voting for 2022 time slot](https://www.when2meet.com/?16947402-7m4PB)
+## Autumn&Winter 2022/2023
+Tuesday, 15:40-17:10, S6
+
+
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 4  |                   | startup meeting, [Zoom link](https://cuni-cz.zoom.us/j/3314383701) (ask [me](mailto:popel@ufal.mff.cuni.cz) for the passphrase)|
+Oct 11 | Martin Popel | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 18 |         | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 25 |         | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
+Nov 1  |         | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
+Nov 15 |         |  |
+Nov 22 |         |  |
+Nov 29 |         |  |
+Dec 6  |         |  |
+Dec 13 |         |  |
+Dec 20 |         |  |
+
+
 
 ## Papers suggestions
 * Krishna et al.: [Downstream Datasets Make Surprisingly Good Pretraining Corpora](https://arxiv.org/pdf/2209.14389.pdf), 2022
