@@ -17,7 +17,7 @@ Nov 1  |         | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova:
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 |         |  |
 Nov 22 | Kristina Szabova        |  |
-Nov 29 |         |  |
+Nov 29 | Michelle Elizabeth        |  |
 Dec 6  |         |  |
 Dec 13 |         |  |
 Dec 20 |         |  |
