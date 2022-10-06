@@ -18,7 +18,7 @@ Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-
 Nov 15 | Ondřej Michálek         |  |
 Nov 22 | Kristina Szabova        |  |
 Nov 29 | Michelle Elizabeth        |  |
-Dec 6  |         |  |
+Dec 6  | Kirill Semenov        |  |
 Dec 13 |         |  |
 Dec 20 |         |  |
 
