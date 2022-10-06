@@ -19,7 +19,7 @@ Nov 15 | Ondřej Michálek         |  |
 Nov 22 | Kristina Szabova        |  |
 Nov 29 | Michelle Elizabeth        |  |
 Dec 6  | Kirill Semenov        |  |
-Dec 13 |         |  |
+Dec 13 | Maja Szász        |  |
 Dec 20 |         |  |
 
 
