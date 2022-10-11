@@ -15,7 +15,7 @@ Oct 18 | Ondřej Michálek | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean
 Oct 25 | Claésia Costa   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Nov 1  | Kateřina Nová  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
-Nov 15 | Kirill Semenov      |  |
+Nov 15 | Kirill Semenov      | Something related to Chinese NLP (TBA soon) |
 Nov 22 | Kristina Szabova        |  |
 Nov 29 | Michelle Elizabeth        |  |
 Dec 6  | Maja Szász        |  |
