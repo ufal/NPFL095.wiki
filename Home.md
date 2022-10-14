@@ -20,7 +20,7 @@ Nov 22 | Kristina Szabova        |  |
 Nov 29 | Michelle Elizabeth        |  |
 Dec 6  | Maja Szász        |  |
 Dec 13 | Miftahul Jannat   |  |
-Dec 20 |         |  |
+Dec 20 | Nils Lusch        |  |
 Jan 3  |         |  |
 
 
