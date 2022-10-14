@@ -5,7 +5,7 @@ Would you expect to find the pair (_kind_, _mean_) in the "Opposite" type? Why? 
 
 2. Which word would you expect to be the closest to the result of calculation
 vector("asymmetric") - vector("disrespectful") + vector("respectful")?<br>
-Bonus: check your guess at http://bionlp-www.utu.fi/wv_demo/ (select English GoogleNews Negative300, use the Word analogy form).
+Bonus: check your guess at <del>http://bionlp-www.utu.fi/wv_demo/</del> http://epsilon-it.utu.fi/wv_demo/ (select English GoogleNews Negative300, use the Word analogy form).
 
 3. Let's have vocabulary of V=4 words (_loves_, _John_, _king_, _Mary_)
 and a sentence s "_John loves Mary_", s = (w1, w2, w3).
@@ -47,6 +47,6 @@ which is both Czech and a currency.
 However, the meaning of phrases like "heavy rain", "kick the bucket", "New York Times" or "Toronto Maple Leafs" is not compositional,
 i.e. it is not a combination of meanings of the individual words.
 How would you cope with that?<br>
-Bonus: check the Nearest words form at http://bionlp-www.utu.fi/wv_demo/ for multi-word expressions (MWE) like swan_song or red_herring.
+Bonus: check the Nearest words form at http://epsilon-it.utu.fi/wv_demo/ for multi-word expressions (MWE) like swan_song or red_herring.
 Try to find one more non-compositional MWE and one compositional MWE present in this demo's vocabulary.
 Guess how these MWEs were selected and/or suggest what would be your approach.
