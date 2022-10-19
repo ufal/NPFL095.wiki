@@ -26,6 +26,7 @@ Jan 3  |         |  |
 
 
 ## Papers suggestions
+* Lester et al: [The Power of Scale for Parameter-Efficient Prompt Tuning](https://aclanthology.org/2021.emnlp-main.243/), 2022. A very interesting paper with a nice 10 minutes video summary.
 * Krishna et al.: [Downstream Datasets Make Surprisingly Good Pretraining Corpora](https://arxiv.org/pdf/2209.14389.pdf), 2022
 * Weiss, Goldberg, Yahav: [Thinking Like Transformers](https://arxiv.org/pdf/2106.06981.pdf), 2021
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
