@@ -15,9 +15,9 @@ Oct 18 | Ondřej Michálek | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean
 Oct 25 | Claésia Costa   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Nov 1  | Kateřina Nová  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
-Nov 15 | Kirill Semenov      |Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system (recommended before reading). [Questions (TBA)]() |
-Nov 22 | Kristina Szabova        |  |
-Nov 29 | Michelle Elizabeth        |  |
+Nov 15 | Kristina Szabova        |  |
+Nov 22 | Michelle Elizabeth        |  |
+Nov 29 | Kirill Semenov     | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system (recommended before reading). [Questions (TBA)]()  |
 Dec 6  | Maja Szász        |  |
 Dec 13 | Miftahul Jannat   |  |
 Dec 20 | Nils Lusch        |  |
