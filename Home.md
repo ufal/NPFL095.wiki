@@ -16,11 +16,11 @@ Oct 25 | Claésia Costa   | Ashish Vaswani et al.: [Attention Is All You Need (T
 Nov 1  | Kateřina Nová  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 | Kristina Szabova   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
-Nov 22 | Michelle Elizabeth | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units) |
+Nov 22 | Michelle Elizabeth | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Nov 29 | Kirill Semenov     | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system (recommended before reading). [Questions (TBA)]()  |
 Dec 6  | Maja Szász        |  |
 Dec 13 | Miftahul Jannat   |  |
-Dec 20 | Nils Lusch        |  |
+Dec 20 | Nils Lusch        | Radford, Wu, Child, Luan, Amodei, Sutskever: [Language Models are Unsupervised Multitask Learners](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf), 2019. [Questions (TBA)](Questions-GPT2) |
 Jan 3  |         |  |
 
 
