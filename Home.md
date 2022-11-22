@@ -64,3 +64,4 @@ Add your suggestions here
 * Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf) ([winner](http://universaldependencies.org/conll17/proceedings/pdf/K17-3002.pdf) of [CoNLL-2017](http://universaldependencies.org/conll17/))
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
+Unless otherwise stated, teaching materials for this course (all content on this wiki) are available under CC BY-SA 4.0.
