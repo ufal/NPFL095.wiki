@@ -11,7 +11,7 @@ There is a passage in the text (section 4.2): “Different numbers of BPE operat
 Suppose that you have an excerpt of the Chinese training corpus. It looks like this:
 
 
-```请讲...清论文...在青岛...从你和从他们``` (the text is nonsense).
+```请讲...清论文...在青岛...从你和从他们``` (the text is nonsense, I picked the characters with illustrative radicals).
 
 
 Its Wubi representation is the following: 
