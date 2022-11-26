@@ -20,9 +20,7 @@ Nov 22 | Michelle Elizabeth | Sennrich, Haddow, Birch: [Neural Machine Translati
 Nov 29 | Kirill Semenov     | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system (recommended before reading). [Questions](Chinese-Sub-Char-BPE)  |
 Dec 6  | Maja Szász        | Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, Sune Lehmann: [Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm](https://arxiv.org/pdf/1708.00524.pdf), Arxiv 2017. |
 Dec 13 | Miftahul Jannat   |  |
-Dec 20 | Nils Lusch        | Radford, Wu, Child, Luan, Amodei, Sutskever: [Language Models are Unsupervised Multitask Learners](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf), 2019. [Questions (TBA)](Questions-GPT2) |
-Jan 3  |         |  |
-
+Dec 20 |         |  |
 
 
 ## Papers suggestions
