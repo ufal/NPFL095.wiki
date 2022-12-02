@@ -17,10 +17,10 @@ Nov 1  | Kateřina Nová  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina T
 Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 15 | Kristina Szabova   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
 Nov 22 | Michelle Elizabeth | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Nov 29 | Kirill Semenov     | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system (recommended before reading). [Questions](Chinese-Sub-Char-BPE)  |
+Nov 29 | Kirill Semenov     | [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system. The paper discussion moved to Dec 20.  |
 Dec 6  | Maja Szász        | Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, Sune Lehmann: [Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm](https://arxiv.org/pdf/1708.00524.pdf), Arxiv 2017. [Questions](Questions-Emoji) |
 Dec 13 | Miftahul Jannat   | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
-Dec 20 |         |  |
+Dec 20 | Kirill Semenov    | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Questions](Chinese-Sub-Char-BPE) |
 
 
 ## Papers suggestions
