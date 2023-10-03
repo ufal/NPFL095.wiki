@@ -17,7 +17,7 @@ Oct 31  |   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BER
 Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 14 |   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Nov 28 |  |  |
+Nov 28 | Karen Li |  |
 Dec 5  |  |  |
 Dec 12 | Martin Biroscak |  |
 Dec 19 |  |  |
