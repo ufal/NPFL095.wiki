@@ -1,6 +1,23 @@
+## Autumn&Winter 2022/2023
+Tuesday, 15:40-17:10, S6
+
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 4  |                   | startup meeting, [Zoom link](https://cuni-cz.zoom.us/j/3314383701) (ask [me](mailto:popel@ufal.mff.cuni.cz) for the passphrase)|
+Oct 11 | Martin Popel | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 18 | Ondřej Michálek | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 25 | Claésia Costa   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
+Nov 1  | Kateřina Nová  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 8  | Natalia Glazyrina | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
+Nov 15 | Kristina Szabova   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
+Nov 22 | Michelle Elizabeth | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
+Nov 29 | Kirill Semenov     | [Brief explanation](https://www.youtube.com/watch?v=tK5Of-_FN5s) of the Chinese writing system. The paper discussion moved to Dec 20.  |
+Dec 6  | Maja Szász        | Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, Sune Lehmann: [Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm](https://arxiv.org/pdf/1708.00524.pdf), Arxiv 2017. [Questions](Questions-Emoji) |
+Dec 13 | Miftahul Jannat   | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
+Dec 20 | Kirill Semenov    | Wei Zhang, Feifei Lin, Xiaodong Wang, Zhenshuang Liang, Zhen Huang: [SubCharacter Chinese-English Neural Machine Translation with Wubi Encoding](https://arxiv.org/ftp/arxiv/papers/1911/1911.02737.pdf), Arxiv 2019. [Questions](Chinese-Sub-Char-BPE) |
+
 ## Autumn&Winter 2021/2022
 Monday, 14:00-15:30, S10
-
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
