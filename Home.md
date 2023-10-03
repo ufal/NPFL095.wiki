@@ -18,7 +18,7 @@ Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing
 Nov 14 |   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Nov 28 | Karen Li |  |
-Dec 5  |  |  |
+Dec 5  | Artem Tartakovskyi |  |
 Dec 12 | Martin Biroscak |  |
 Dec 19 |  |  |
 Jan 9  |  |  |
