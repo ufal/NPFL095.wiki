@@ -19,7 +19,7 @@ Nov 14 |   | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few 
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Nov 28 |  |  |
 Dec 5  |  |  |
-Dec 12 |  |  |
+Dec 12 | Martin Biroscak |  |
 Dec 19 |  |  |
 Jan 9  |  |  |
 
