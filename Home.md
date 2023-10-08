@@ -21,7 +21,7 @@ Nov 28 | Karen Li |  |
 Dec 5  | Artem Tartakovskyi |  |
 Dec 12 | Martin Biroscak |  |
 Dec 19 | Kate Lutsai |  |
-Jan 9  |  |  |
+Jan 9  | Kristýna Klesnilová |  |
 
 ## Papers suggestions
 * Lester et al: [The Power of Scale for Parameter-Efficient Prompt Tuning](https://aclanthology.org/2021.emnlp-main.243/), 2022. A very interesting paper with a nice 10 minutes video summary.
