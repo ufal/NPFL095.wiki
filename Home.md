@@ -20,7 +20,7 @@ Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of
 Nov 28 | Karen Li |  |
 Dec 5  | Artem Tartakovskyi |  |
 Dec 12 | Martin Biroscak |  |
-Dec 19 |  |  |
+Dec 19 | Kate Lutsai |  |
 Jan 9  |  |  |
 
 ## Papers suggestions
