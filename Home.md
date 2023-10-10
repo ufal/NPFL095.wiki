@@ -11,7 +11,7 @@ date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
 Oct 3  |                   | startup meeting |
 Oct 10 | Martin Popel | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
-Oct 17 | | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 17 | Jan-Felix Klumpp | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
 Oct 24 | Jose Maldonado  | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Oct 31  | Petr Kašpárek | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
