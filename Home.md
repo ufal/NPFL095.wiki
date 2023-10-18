@@ -17,7 +17,7 @@ Oct 31  | Petr Kašpárek | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina T
 Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
 Nov 14 | Darya Hryhoryeva | Timo Schick, Hinrich Schütze: [Exploiting Cloze Questions for Few Shot Text Classification and Natural Language Inference](https://aclanthology.org/2021.eacl-main.20.pdf), EACL 2021. [Questions](Questions-Cloze) |
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Nov 28 | Karen Li |  |
+Nov 28 | Karen Li | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023 |
 Dec 5  | Artem Tartakovskyi |  |
 Dec 12 | Martin Biroscak |  |
 Dec 19 | Kate Lutsai |  |
@@ -60,6 +60,10 @@ Add your suggestions here
 * Chen and Manning: [A Fast and Accurate Dependency Parser using Neural Networks](http://www.aclweb.org/anthology/D14-1082)
 * Ammar, W. et al.: [Many Languages, One Parser](https://arxiv.org/pdf/1602.01595.pdf)
 * Dozat and Manning: [Deep biaffine attention for neural dependency parsing](https://arxiv.org/pdf/1611.01734.pdf) ([winner](http://universaldependencies.org/conll17/proceedings/pdf/K17-3002.pdf) of [CoNLL-2017](http://universaldependencies.org/conll17/))
+
+### LLM
+
+* Zhang et al.: [Multimodal Chain-of-Thought Reasoning in Language Models](https://arxiv.org/abs/2302.00923)
 
 See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
 Unless otherwise stated, teaching materials for this course (all content on this wiki) are available under CC BY-SA 4.0.
