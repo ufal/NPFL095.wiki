@@ -4,7 +4,7 @@
 
    { 'w i n </w>' : 3, 'w i n n e r </w>' : 2, 'o l d e s t </w>': 6, 'w i d e s t </w>': 1 }
 
-   What will be the first two BPE merge operations?
+   What will be the first two BPE merge operations? In case of multiple possible correct answers, list just one of them and explain.
 
 3. What are the advantages and disadvantages of *BPE* (independently applied on the source and target language) versus 
    *joint BPE*?
