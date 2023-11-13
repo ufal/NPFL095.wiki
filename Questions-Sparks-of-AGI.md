@@ -5,7 +5,7 @@ The paper was written in the period when GPT4 was still under development. Do yo
 **Question 2**
 
 I asked GPT to opine on the likelihood of a person's profession based on the short description.
-Thinking in terms of Do you agree with the GPT4 reply? Please justify your answer.
+Do you agree with the GPT4 reply? Please justify your answer.
 
 _Prompt:_
 What is the most likely profession out of two suggested based on the below description? 
