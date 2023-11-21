@@ -19,7 +19,7 @@ Nov 14 | Darya Hryhoryeva | Sebastien Bubeck et al.: [Sparks of Artificial Gener
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Nov 28 | Karen Li | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. |
 Dec 5  | Artem Tartakovskyi | Jakub Náplava, Milan Straka: [Grammatical Error Correction in Low-Resource Scenarios](https://aclanthology.org/D19-5545.pdf), 2019 | 
-Dec 12 | Martin Biroscak | Yanrong Ji1,†, Zhihan Zhou2,†, Han Liu2,* and Ramana V. Davuluri [Evolutionary-scale prediction of atomic level protein structure with a language model](https://www.[biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf](https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf)) |
+Dec 12 | Martin Biroscak | Meta Fundamental AI Research Protein Team [Evolutionary-scale prediction of atomic level protein structure with a language model](https://www.[biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf](https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf)) |
 Dec 19 | Kate Lutsai |  |
 Jan 9  | Kristýna Klesnilová |  |
 
