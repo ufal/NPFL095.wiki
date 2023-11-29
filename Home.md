@@ -18,7 +18,7 @@ Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing
 Nov 14 | Darya Hryhoryeva | Sebastien Bubeck et al.: [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/pdf/2303.12712.pdf), 2023. **Chapters: 8, 9.3(Bias),10** [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Sparks-of-AGI)|
 Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Nov 28 | Karen Li | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer) |
-Dec 5  | Artem Tartakovskyi | Jakub Náplava, Milan Straka: [Grammatical Error Correction in Low-Resource Scenarios](https://aclanthology.org/D19-5545.pdf), 2019 | 
+Dec 5  | Artem Tartakovskyi | Jakub Náplava, Milan Straka: [Grammatical Error Correction in Low-Resource Scenarios](https://aclanthology.org/D19-5545.pdf), 2019. [Questions](Questions-GEC) | 
 Dec 12 | Martin Biroscak | Zeming Lin et al [Evolutionary-scale prediction of atomic level protein structure with a language model](https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf)) |
 Dec 19 | Kate Lutsai |  |
 Jan 9  | Kristýna Klesnilová |  |
