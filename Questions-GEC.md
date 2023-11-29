@@ -8,3 +8,7 @@ What are the main differences between these three approaches and which one is us
 Do they use it for the same purpose? If not, what is the difference?
 
 4. How would you detect overfitting? Does the finetuning applied in the paper lead to overfitting? If yes: when, why and for which languages (and why not for the other languages)?
+
+5. Why are the W&I+L test in Table 5 notably higher than the W&I+L dev scores?
+
+6. Bonus: Select a sentence from the paper (from the main text, not from the examples) with grammatical or stylistic errors in English and annotate the errors using the error types from Table 1 (or suggest a new type).
