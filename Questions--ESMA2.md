@@ -1,0 +1,18 @@
+1. Proteins are the building blocks of life. Each protein is a chain of individual amino acids, of which there are 20. A central problem of biology is to take this amino acid sequence and predict the 3D shape of the corresponding protein. This paper tries to attack this problem with NLP.
+Can you describe how they model the NLP task? (What method, from a paper that was presented in class, do they use? What's the input, output? What loss is used?) 
+
+2. "Attention is all you need" yielded three variations that are commonly used: Encoder, Decoder, and Encoder + Decoder.
+Protein language models, including this paper, tend to use only one approach one of those three. 
+Which one? Why? Any ideas when the different approaches might be used (in protein language models)?
+
+3. Even though the domain is completely different from NLP,  the problem shares an important assumption with NLP. What is it? (You can find multiple parallels:))
+
+4. In the context of protein structure prediction, the metric of choice tends to be RMSD (root mean square deviation). To compute this metric,
+you compare each predicted point in the structure to the true position (found out experimentally through X-rays and the like), and report the average distance.
+In Figure 1F, they report this metric, in the hope of proving/showing a property of LLMs. Can you name it? Did the authors convince you?
+![image](https://github.com/ufal/NPFL095/assets/23616059/6b8207a6-bfb6-4adf-9139-c03b49de1973)
+
+BONUS: If you read into the details, you will note that the model doesn't predict the structure itself. Rather a module takes in the output of the model
+and computes the 3D structure. Do you think an end2end approach will be feasible within the near future? Why, why not?
+
+
