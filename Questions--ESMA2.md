@@ -1,5 +1,5 @@
 1. Proteins are the building blocks of life. Each protein is a chain of individual amino acids, of which there are 20. A central problem of biology is to take this amino acid sequence and predict the 3D shape of the corresponding protein. This paper tries to attack this problem with NLP.
-Can you describe how they model the NLP task? (What method, from a paper that was presented in class, do they use? What's the input, output? What loss is used?) 
+Can you describe how they model the NLP task? (What method, from a paper that was presented in class, do they use? What's the input, output? What metric is used?) 
 
 2. "Attention is all you need" yielded three variations that are commonly used: Encoder, Decoder, and Encoder + Decoder.
 Protein language models, including this paper, tend to use only one approach one of those three. 
