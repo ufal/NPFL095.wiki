@@ -3,7 +3,7 @@ Can you describe how they model the NLP task? (What method, from a paper that wa
 
 2. "Attention is all you need" yielded three variations that are commonly used: Encoder, Decoder, and Encoder + Decoder.
 Protein language models, including this paper, tend to use only one approach one of those three. 
-Which one? Why? Any ideas when the different approaches might be used (in protein language models)?
+Which one? Any guess on why? Any ideas when the different approaches might be used (in protein language models)?
 
 3. Even though the domain is completely different from NLP,  the problem shares an important assumption with NLP. What is it? (You can find multiple parallels:))
 
