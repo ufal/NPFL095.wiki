@@ -16,6 +16,6 @@ In Figure 1F, they report this metric, in the hope of proving/showing a property
 https://arxiv.org/pdf/2206.07682.pdf
 
 BONUS: If you read into the details, you will note that the model doesn't predict the structure itself. Rather a module takes in the output of the model
-and computes the 3D structure. Do you think an end2end approach will be feasible within the near future? Why, why not?
+and computes the 3D structure. Do you think an end2end approach will be feasible, where a language model predicts the structure directly, within the near future? Why, why not?
 
 
