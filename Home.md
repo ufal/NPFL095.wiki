@@ -21,7 +21,7 @@ Nov 28 | Karen Li | Schick et al.: [Toolformer: Language Models Can Teach Themse
 Dec 5  | Artem Tartakovskyi | Jakub Náplava, Milan Straka: [Grammatical Error Correction in Low-Resource Scenarios](https://aclanthology.org/D19-5545.pdf), 2019. [Questions](Questions-GEC) | 
 Dec 12 | Martin Biroscak | Zeming Lin et al [Evolutionary-scale prediction of atomic level protein structure with a language model](https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf)) [Questions](https://github.com/ufal/NPFL095/wiki/Questions--ESM2) |
 Dec 19 | Kate Lutsai | Lightman, Kosaraju, and Burda et al.: [Let’s Verify Step by Step](https://cdn.openai.com/improving-mathematical-reasoning-with-process-supervision/Lets_Verify_Step_by_Step.pdf), 2023. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Let%E2%80%99s-Verify-Step-by-Step)
-Jan 9  | Kristýna Klesnilová |  |
+Jan 9  | Kristýna Klesnilová | Korbak et al.: [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf), 2023. Questions |
 
 ## Papers suggestions
 * Lester et al: [The Power of Scale for Parameter-Efficient Prompt Tuning](https://aclanthology.org/2021.emnlp-main.243/), 2022. A very interesting paper with a nice 10 minutes video summary.
