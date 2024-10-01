@@ -14,7 +14,7 @@ Oct 15 |                   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean
 Oct 22 |                   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Oct 29  |                  | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 5  | no seminar        | Dean's day |
-Nov 12 |                   | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
+Nov 12 |                   | |
 Nov 19 |                   | |
 Nov 26 |                   | |
 Dec 3  |                   | |
@@ -22,6 +22,7 @@ Dec 10 |                   | |
 Dec 17 |                   | |
 
 ## Papers suggestions
+* Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
 * Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer)
 * Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units)
 * Sebastien Bubeck et al.: [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/pdf/2303.12712.pdf), 2023. **Chapters: 8, 9.3(Bias),10** [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Sparks-of-AGI)
