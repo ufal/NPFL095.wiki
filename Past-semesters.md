@@ -1,3 +1,23 @@
+## Autumn&Winter 2023/2024
+Tuesday, 12:20-13:50, S7
+
+
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 3  |                   | startup meeting |
+Oct 10 | Martin Popel | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 17 | Jan-Felix Klumpp | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 24 | Jose Maldonado + Nam Luu | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
+Oct 31  | Petr Kašpárek | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 7  | Prokop Hanžl | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)|
+Nov 14 | Darya Hryhoryeva | Sebastien Bubeck et al.: [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/pdf/2303.12712.pdf), 2023. **Chapters: 8, 9.3(Bias),10** [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Sparks-of-AGI)|
+Nov 21 | Tomas Sourada | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
+Nov 28 | Karen Li | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer) |
+Dec 5  | Artem Tartakovskyi | Jakub Náplava, Milan Straka: [Grammatical Error Correction in Low-Resource Scenarios](https://aclanthology.org/D19-5545.pdf), 2019. [Questions](Questions-GEC) | 
+Dec 12 | Martin Biroscak | Zeming Lin et al [Evolutionary-scale prediction of atomic level protein structure with a language model](https://www.biorxiv.org/content/biorxiv/early/2022/10/31/2022.07.20.500902.full.pdf)) [Questions](https://github.com/ufal/NPFL095/wiki/Questions--ESM2) |
+Dec 19 | Kate Lutsai | Lightman, Kosaraju, and Burda et al.: [Let’s Verify Step by Step](https://cdn.openai.com/improving-mathematical-reasoning-with-process-supervision/Lets_Verify_Step_by_Step.pdf), 2023. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Let%E2%80%99s-Verify-Step-by-Step)
+Jan 9  | Kristýna Klesnilová | Korbak et al.: [Pretraining Language Models with Human Preferences](https://arxiv.org/pdf/2302.08582.pdf), 2023. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Pretraining-Language-Models-with-Human-Preferences) |
+
 ## Autumn&Winter 2022/2023
 Tuesday, 15:40-17:10, S6
 
