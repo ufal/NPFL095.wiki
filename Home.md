@@ -14,7 +14,7 @@ Oct 15 | Michal Tichý | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [E
 Oct 22 | Ori Moscovitz     | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Oct 29 | Patrik Backo      | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 5  | no seminar        | Dean's day |
-Nov 12 | Pavel Šindelář    | Le Bronnec et al. [LOCOST: State-Space Models for Long Document Abstractive Summarization](https://aclanthology.org/2024.eacl-long.69) EACL 2024 |
+Nov 12 | Pavel Šindelář    | Le Bronnec et al.: [LOCOST: State-Space Models for Long Document Abstractive Summarization](https://aclanthology.org/2024.eacl-long.69), EACL 2024. |
 Nov 19 |                   | |
 Nov 26 |                   | |
 Dec 3  |                   | |
