@@ -1,5 +1,5 @@
-1. What other ways (at least one) can we use to achieve less than asymptotically quadratic computational complexity (o(n^2)) as a function of context window size?
-Hint if you have no other ideas: https://aclanthology.org/2022.findings-naacl.55/
+1. What other ways (at least one) can we use to achieve less than asymptotically quadratic time complexity (o(n^2)) as a function of context window size?
+Some have been shown before but if you have no other ideas or want to see a new one: https://aclanthology.org/2022.findings-naacl.55/
 
 2. Which sentence sets could be chosen by the GSG as the pseudo summary for k = 1 from the document sentence set:
 {"My cat is playing.", "My dog is sleeping", "My cat and my dog are in the house."}
