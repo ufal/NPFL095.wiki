@@ -2,9 +2,7 @@
 Some have been shown before but if you have no other ideas or want to see a new one: https://aclanthology.org/2022.findings-naacl.55/
 
 2. Which sentence sets could be chosen by the GSG as the pseudo summary for k = 1 from the document sentence set:
-
 {"My cat is playing.", "My dog is sleeping", "My cat and my dog are in the house."}
-
 calculate the explicit ROUGE-1 scores with the rest of the document for each sentence
 
 3. let us have 
