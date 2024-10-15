@@ -29,13 +29,14 @@ u = (1, 2)^T
 calculate the vector y as in eq. 2 using the definition of "causal" convolution in eq. 5
 
 
-4. only if you have nothing better to do, hand calculate the convolution using the discrete Fourier transform or the fast Fourier transform
-hint: to get the vector y containing the Fourier transform of x we use:
+4. Calculate the discrete Fourier transform of u and k and their point-wise product. 
+bonus: Show that for two sets of two samples (a0, a1), (b0, b1) multiplying the DFTs and then applying the inverse Fourier transform we get the same expression as for convolution.
+hint: to get the vector z containing the discrete Fourier transform of y we use:
 ```
-y0 = x0 + x1
-y1 = x0 − x1
-x0 = 1/y0 + 1/y1
-x1 = 1/y0 - 1/y1
+z0 = y0 + y1
+z1 = y0 − y1
+y0 = (z0 + z1) / 2
+y1 = (z0 - z1) / 2
 ```
 
 
