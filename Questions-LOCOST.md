@@ -35,6 +35,4 @@ hint: to get the vector z containing the discrete Fourier transform of y we use:
 ```
 z0 = y0 + y1
 z1 = y0 − y1
-y0 = (z0 + z1) / 2
-y1 = (z0 - z1) / 2
 ```
