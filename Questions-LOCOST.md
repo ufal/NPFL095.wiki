@@ -6,9 +6,13 @@ Some have been shown before but if you have no other ideas or want to see a new 
 {"cats playing", "dogs sleeping", "cats dogs in house"}
 
 Check by calculating the explicit average ROUGE-1F1 scores with the rest of the document for each sentence.
+
 ROUGE-1recall​ is the percentage of unigrams from reference contained in candidate.
+
 ROUGE-1precision is the percentage of unigrams from reference contained in candidate.
+
 ROUGE-1F1 = 2⋅recall⋅precision / (recall+precision).
+
 F1 score is 0 if both precision and recall are 0.
 
 3. let us have 
