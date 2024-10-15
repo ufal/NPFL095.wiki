@@ -29,7 +29,7 @@ u = (1, 2)^T
 calculate the vector y as in eq. 2 using the definition of "causal" convolution in eq. 5
 
 
-4. Calculate the discrete Fourier transform of u and k and their point-wise product.
+4. Calculate the discrete Fourier transform of u and k and the point-wise product of these DFTs.
 
 hint: to get the vector z containing the discrete Fourier transform of a two sample y we use:
 ```
