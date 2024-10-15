@@ -6,9 +6,13 @@ Some have been shown before but if you have no other ideas or want to see a new 
 {"cats playing", "dogs sleeping", "cats dogs in house"}
 
 Check by calculating the explicit average ROUGE-1F1 scores with the rest of the document for each sentence.
+
 ROUGE-1recall​= percentage of unigrams from reference contained in candidate
+
 ROUGE-1precision= percentage of unigrams from reference contained in candidate
+
 ROUGE-1F1= 2⋅recall⋅precision / (recall+precision)
+
 F1 score is 0 if both precision and recall are 0.
 
 3. let us have 
@@ -26,7 +30,7 @@ calculate the vector y as in eq. 2 using the definition of causal convolution in
 
 
 4. Calculate the discrete Fourier transform of u and k and their point-wise product. 
-bonus: Show that for two sets of two samples (a0, a1), (b0, b1) multiplying the DFTs and then applying the inverse Fourier transform we get the same expression as for convolution.
+
 hint: to get the vector z containing the discrete Fourier transform of y we use:
 ```
 z0 = y0 + y1
