@@ -30,6 +30,7 @@ calculate the vector y as in eq. 2 using the definition of "causal" convolution 
 
 
 4. Calculate the discrete Fourier transform of u and k and their point-wise product.
+
 hint: to get the vector z containing the discrete Fourier transform of y we use:
 ```
 z0 = y0 + y1
