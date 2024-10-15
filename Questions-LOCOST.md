@@ -1,4 +1,3 @@
-
 1. What other ways (at least one) can we use to achieve less than asymptotically quadratic time complexity (o(n^2)) as a function of context window size?
 Some have been shown before but if you have no other ideas or want to see a new one: https://aclanthology.org/2022.findings-naacl.55/
 
@@ -23,7 +22,7 @@ b = (2, 1)^T
 c = (1, 3)^T
 u = (1, 2)^T
 ```
-calculate the vector y as in eq. 2 using the definition of "causal" convolution in eq. 5
+calculate the vector y as in eq. 2 using the definition of causal convolution in eq. 5
 
 
 4. Calculate the discrete Fourier transform of u and k and their point-wise product. 
