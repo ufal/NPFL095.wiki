@@ -11,8 +11,6 @@ ROUGE-1precision is the percentage of unigrams from reference contained in candi
 ROUGE-1F1 = 2⋅recall⋅precision / (recall+precision).
 F1 score is 0 if both precision and recall are 0.
 
-calculate the explicit ROUGE-1 scores with the rest of the document for each sentence
-
 3. let us have 
 
 ```
