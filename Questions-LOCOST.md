@@ -29,7 +29,7 @@ u = (1, 2)^T
 Calculate the vector y as in eq. 2 using the definition of circular convolution in eq. 6 (we modulo the indexes as we would with python indexing).
 
 
-4. Calculate U and K, the discrete Fourier transforms of u and k. Calculate the inverse DFT of the point-wise product of U and K.
+4. Calculate U and K, the discrete Fourier transforms of u and k. Calculate the inverse DFT of the point-wise product of UK.
 
 bonus: Show that in general multiplying 2d vectors in the spectral domain and then transforming them back is the same as calculating their convolution.
 
