@@ -26,13 +26,17 @@ b = (2, 1)^T
 c = (1, 3)^T
 u = (1, 2)^T
 ```
-calculate the vector y as in eq. 2 using the definition of causal convolution in eq. 5
+Calculate the vector y as in eq. 2 using the definition of circular convolution in eq. 6 (we modulo the indexes as we would with python indexing).
 
 
-4. Calculate the discrete Fourier transform of u and k and their point-wise product. 
+4. Calculate U and K the discrete Fourier transform of u and k. Calculate the inverse DFT of the point-wise product UXK.
+
+bonus: Show that in general multiplying 2d vectors in the spectral domain and then transforming them back is the same as calculating their convolution.
 
 hint: to get the vector z containing the discrete Fourier transform of y we use:
 ```
-z0 = y0 + y1
-z1 = y0 − y1
+z1 = y1 + y2
+z2 = y1 − y2
+y1 = (z1 + z2) / 2
+y2 = (z1 - z2) / 2
 ```
