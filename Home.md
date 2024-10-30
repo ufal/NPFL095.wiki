@@ -18,7 +18,7 @@ Nov 12 | Pavel Šindelář    | Le Bronnec et al.: [LOCOST: State-Space Models f
 Nov 19 |                   | |
 Nov 26 |                   | |
 Dec 3  |                   | |
-Dec 10 |                   | |
+Dec 10 | Michal Tichý      | |
 Dec 17 |                   | |
 
 ## Papers suggestions
