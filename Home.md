@@ -19,7 +19,7 @@ Nov 19 |                   | |
 Nov 26 |                   | |
 Dec 3  |                   | |
 Dec 10 | Michal Tichý      | |
-Dec 17 |                   | |
+Dec 17 | Patrik Backo      | |
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
