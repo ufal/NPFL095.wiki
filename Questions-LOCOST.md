@@ -25,6 +25,7 @@ A =
 b = (2, 1)^T
 c = (1, 3)^T
 u = (1, 2)^T
+d = 0
 ```
 Calculate the vector y as in eq. 2 using the definition of circular convolution in eq. 6 (we modulo the indexes as we would with python indexing).
 
