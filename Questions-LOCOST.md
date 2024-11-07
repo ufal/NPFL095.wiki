@@ -9,7 +9,7 @@ Check by calculating the explicit average ROUGE-1F1 scores with the rest of the 
 
 ROUGE-1recall​= percentage of unigrams from reference contained in candidate
 
-ROUGE-1precision= percentage of unigrams from reference contained in candidate
+ROUGE-1precision= percentage of unigrams from candidate contained in reference
 
 ROUGE-1F1= 2⋅recall⋅precision / (recall+precision)
 
