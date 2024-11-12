@@ -16,7 +16,7 @@ Oct 29 | Patrik Backo      | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina 
 Nov 5  | no seminar        | Dean's day |
 Nov 12 | Pavel Šindelář    | Le Bronnec et al.: [LOCOST: State-Space Models for Long Document Abstractive Summarization](https://aclanthology.org/2024.eacl-long.69), EACL 2024. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-LOCOST)|
 Nov 19 |                   | |
-Nov 26 |                   | |
+Nov 26 |  Ori Moscovitz    | | Shmidman et al.: [Do Pretrained Contextual Language Models Distinguish between Hebrew Homograph Analyses?] (https://aclanthology.org/2023.eacl-main.59.pdf) |
 Dec 3  |                   | |
 Dec 10 | Michal Tichý      | |
 Dec 17 | Patrik Backo      | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer) |
