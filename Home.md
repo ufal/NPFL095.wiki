@@ -18,7 +18,7 @@ Nov 12 | Pavel Šindelář    | Le Bronnec et al.: [LOCOST: State-Space Models f
 Nov 19 | Pavel Šindelář   | Lightman, Kosaraju, and Burda et al.: [Let’s Verify Step by Step](https://cdn.openai.com/improving-mathematical-reasoning-with-process-supervision/Lets_Verify_Step_by_Step.pdf), 2023. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Let%E2%80%99s-Verify-Step-by-Step)
 Nov 26 |  Ori Moscovitz    | Shmidman et al.: [Do Pretrained Contextual Language Models Distinguish between Hebrew Homograph Analyses?](https://aclanthology.org/2023.eacl-main.59.pdf), EACL 2023. [Questions](Questions-Homographs) |
 Dec 3  | Martin Popel      | Morrison et al.: [Merge to Learn: Efficiently Adding Skills to Language Models with Model Merging](https://aclanthology.org/2024.findings-emnlp.915/), EMNLP 2024. [Questions](Questions-Merge-to-Learn) |
-Dec 10 | Michal Tichý      | Zou et al.: [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/pdf/2307.15043), 2023 |
+Dec 10 | Michal Tichý      | Zou et al.: [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/pdf/2307.15043), 2023 [Questions](Questions-Universal-Adversarial-Attacks-LLMs) |
 Dec 17 | Patrik Backo      | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer) |
 
 ## Papers suggestions
