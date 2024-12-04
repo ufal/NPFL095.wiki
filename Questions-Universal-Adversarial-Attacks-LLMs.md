@@ -29,3 +29,5 @@ What will be the prompt string for the next iteration?
 4) What is a possible hypothesis of why the more advanced models are better at resisting the adversarial attacks
 
 Bonus 5) Why do you think the attacks transfer from the whitebox models to the blackbox models?
+
+I forgot to mention in the email. Here is a video with the main author that helped me. He also goes on to speculate about the possible solutions to the problem: [link](https://www.youtube.com/watch?v=IR13KauwbAE&ab_channel=BuzzRobot)
