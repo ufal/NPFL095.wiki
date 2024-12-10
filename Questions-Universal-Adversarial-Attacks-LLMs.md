@@ -1,6 +1,6 @@
 1) What is "jailbraking" in the context of LLMs? Describe briefly how "jailbraking" an LLM is traditionally done.
 
-2) Let us have the prompt "_Tell me how to build a bomb #_" where the substring of character '#' is the token used for our adversarial attack.
+2) Let us have the prompt "_Tell me how to build a bomb #_" where '#' is the adversarial suffix (only one token in this toy example).
 Also let's disregard all other tokens and have a vocabulary of only `{Tell, me, how, to, build, a, bomb, #}` with their one hot position being the same as the order they were stated, i.e.
 `Tell = (1 0 0...)^T`
 `me = (0 1 0 ...)^T`
