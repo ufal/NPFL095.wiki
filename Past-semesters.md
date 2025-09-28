@@ -1,3 +1,21 @@
+## Autumn&Winter 2024/2025
+Tuesday, 17:20-18:50, S11
+
+date   | **speaker**       | **paper** |
+-------|-------------------|-----------|
+Oct 1  |                   | startup meeting |
+Oct 8  | Martin Popel | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 15 | Michal Tichý | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 22 | Ori Moscovitz     | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
+Oct 29 | Patrik Backo      | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 5  | no seminar        | Dean's day |
+Nov 12 | Pavel Šindelář    | Le Bronnec et al.: [LOCOST: State-Space Models for Long Document Abstractive Summarization](https://aclanthology.org/2024.eacl-long.69), EACL 2024. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-LOCOST)|
+Nov 19 | Pavel Šindelář   | Lightman, Kosaraju, and Burda et al.: [Let’s Verify Step by Step](https://cdn.openai.com/improving-mathematical-reasoning-with-process-supervision/Lets_Verify_Step_by_Step.pdf), 2023. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Let%E2%80%99s-Verify-Step-by-Step)
+Nov 26 |  Ori Moscovitz    | Shmidman et al.: [Do Pretrained Contextual Language Models Distinguish between Hebrew Homograph Analyses?](https://aclanthology.org/2023.eacl-main.59.pdf), EACL 2023. [Questions](Questions-Homographs) |
+Dec 3  | Martin Popel      | Morrison et al.: [Merge to Learn: Efficiently Adding Skills to Language Models with Model Merging](https://aclanthology.org/2024.findings-emnlp.915/), EMNLP 2024. [Questions](Questions-Merge-to-Learn) |
+Dec 10 | Michal Tichý      | Zou et al.: [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/pdf/2307.15043), 2023 [Questions](Questions-Universal-Adversarial-Attacks-LLMs) |
+Dec 17 | Patrik Backo      | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023. [Questions](Questions-Toolformer) |
+
 ## Autumn&Winter 2023/2024
 Tuesday, 12:20-13:50, S7
 
