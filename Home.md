@@ -18,7 +18,7 @@ Nov 10 |Diana Pavlenok|   |
 Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
 Nov 24 | Alina Haitota          |   |
 Dec 1  | Roman Tomchik            |   |
-Dec 8  |             |   |
+Dec 8  | Hanseo Yoo            |   |
 Dec 15 |             |   |
 
 ## Papers suggestions
