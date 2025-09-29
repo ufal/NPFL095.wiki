@@ -16,8 +16,8 @@ Oct 27 | TBA          | TBA |
 Nov 3  |              | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 10 |             |   |
 Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
-Nov 24 |             |   |
-Dec 1  |             |   |
+Nov 24 | Alina Haitota          |   |
+Dec 1  | Roman Tomchik            |   |
 Dec 8  |             |   |
 Dec 15 |             |   |
 
