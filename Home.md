@@ -14,7 +14,6 @@ Oct 13 |              | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Ef
 Oct 20 |              | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer)|
 Oct 27 | TBA          | TBA |
 Nov 3  |              | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
-Nov 3  |             |   |
 Nov 10 |             |   |
 Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
 Nov 24 |             |   |
