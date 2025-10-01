@@ -19,7 +19,7 @@ Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
 Nov 24 | Alina Haitota          |   |
 Dec 1  | Roman Tomchik            |   |
 Dec 8  | Rob Chiocchio |   |
-Dec 15 | Kornelia Skorupinska            |   |
+Dec 15 | Kornelia Skorupinska   |  Thibault Sellam, Dipanjan Das, Ankur Parikh: [[BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf)|
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
