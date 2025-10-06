@@ -19,7 +19,7 @@ Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
 Nov 24 | Roman Tomchik          | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
 Dec 1  | Alina Haitota            | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
 Dec 8  | Rob Chiocchio |   |
-Dec 15 | Kornelia Skorupinska   |  Thibault Sellam, Dipanjan Das, Ankur Parikh: [[BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf)|
+Dec 15 | Kornelia Skorupinska   |  Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020 |
 Jan 5  |  |   |
 
 ## Papers suggestions
