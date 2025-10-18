@@ -18,7 +18,7 @@ Nov 10 |Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can T
 Nov 17 | no seminar  | Struggle for Freedom and Democracy Day | 
 Nov 24 | Roman Tomchik          | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
 Dec 1  | Alina Haitota            | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
-Dec 8  | Rob Chiocchio |   |
+Dec 8  | Rob Chiocchio | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-NMT-Subword-Units) |
 Dec 15 | Kornelia Skorupinska   |  Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020 |
 Jan 5  |  |   |
 
