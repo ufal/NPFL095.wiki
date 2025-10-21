@@ -19,8 +19,8 @@ Nov 17 | no seminar  | Struggle for Freedom and Democracy Day |
 Nov 24 | Roman Tomchik          | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
 Dec 1  | Alina Haitota            | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
 Dec 8  | Rob Chiocchio | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Dec 15 | Kornelia Skorupinska   |  Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020 |
-Jan 5  |  |   |
+Dec 15 |  Benjamin Reeves  |  Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. |
+Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020  |
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
