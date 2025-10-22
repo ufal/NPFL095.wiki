@@ -11,15 +11,15 @@ date   | **speaker**       | **paper** |
 Sep 29 |                   | startup meeting |
 Oct 6  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
 Oct 13 | Martin Popel      | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
-Oct 20 | Jan Pavelka  | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
-Oct 27 | TBA          | TBA |
-Nov 3  | Hanseo Yoo             | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
-Nov 10 |Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools] (https://arxiv.org/abs/2302.04761), 2023 |
-Nov 17 | no seminar  | Struggle for Freedom and Democracy Day | 
-Nov 24 | Roman Tomchik          | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
-Dec 1  | Alina Haitota            | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
-Dec 8  | Rob Chiocchio | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Dec 15 |  Benjamin Reeves  |  Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. |
+Oct 20 | Jan Pavelka       | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
+Oct 27 | --                   | Turing Game (online) |
+Nov 3  | Hanseo Yoo           | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 10 | Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools] (https://arxiv.org/abs/2302.04761), 2023.  [Questions](Questions-Toolformer) |
+Nov 17 | no seminar           | Struggle for Freedom and Democracy Day | 
+Nov 24 | Roman Tomchik        | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
+Dec 1  | Alina Haitota        | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
+Dec 8  | Rob Chiocchio        | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
+Dec 15 | Benjamin Reeves      | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
 Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020  |
 
 ## Papers suggestions
