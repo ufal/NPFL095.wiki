@@ -14,7 +14,7 @@ Oct 13 | Martin Popel      | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean
 Oct 20 | Jan Pavelka       | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
 Oct 27 | --                   | Turing Game (online) |
 Nov 3  | Hanseo Yoo           | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
-Nov 10 | Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools] (https://arxiv.org/abs/2302.04761), 2023.  [Questions](Questions-Toolformer) |
+Nov 10 | Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761), 2023.  [Questions](Questions-Toolformer) |
 Nov 17 | no seminar           | Struggle for Freedom and Democracy Day | 
 Nov 24 | Roman Tomchik        | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
 Dec 1  | Alina Haitota        | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
