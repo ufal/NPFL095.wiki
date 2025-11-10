@@ -16,8 +16,8 @@ Oct 27 | --                   | Turing Game (online) |
 Nov 3  | Hanseo Yoo           | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 10 | Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/pdf/2302.04761), 2023.  [Questions](Questions-Toolformer) |
 Nov 17 | no seminar           | Struggle for Freedom and Democracy Day | 
-Nov 24 | Roman Tomchik        | Sarthak Jain, Byron C. Wallace: [Attention is not Explanation](https://aclanthology.org/N19-1357.pdf), 2019 |
-Dec 1  | Alina Haitota        | Sarah Wiegreffe, Yuval Pinter: [Attention is not not Explanation](https://aclanthology.org/D19-1002.pdf), 2019 |
+Nov 24 | Roman Tomchik        | Sebastien Bubeck et al.: [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/pdf/2303.12712.pdf), 2023. **Chapters: 8, 9.3(Bias),10** [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Sparks-of-AGI) |
+Dec 1  | Alina Haitota        | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
 Dec 8  | Rob Chiocchio        | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
 Dec 15 | Benjamin Reeves      | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
 Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020  |
@@ -31,7 +31,7 @@ Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BL
 * Krishna et al.: [Downstream Datasets Make Surprisingly Good Pretraining Corpora](https://arxiv.org/pdf/2209.14389.pdf), 2022
 * Weiss, Goldberg, Yahav: [Thinking Like Transformers](https://arxiv.org/pdf/2106.06981.pdf), 2021
 * Ivan Provilkov, Dmitrii Emelianenko, Elena Voita: [BPE-Dropout: Simple and Effective Subword Regularization](https://www.aclweb.org/anthology/2020.acl-main.170.pdf), 2020 [Questions](Questions-BPE-Dropout)
-*  Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html).
+* Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html).
 
 
 ## Papers suggested by students
