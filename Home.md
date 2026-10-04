@@ -3,24 +3,21 @@
 See [Requirements for getting credits](https://github.com/ufal/NPFL095/wiki/Requirements-for-getting-credits).
 Let [me](mailto:popel@ufal.mff.cuni.cz) know if you are interested in this course.
 
-## Autumn&Winter 2025/2026
-Monday, 17:20-18:50, S6
+## Autumn&Winter 2026/2027
+Monday, 16:00-17:30, S1
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
-Sep 29 |                   | startup meeting |
-Oct 6  | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
-Oct 13 | Martin Popel      | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
-Oct 20 | Jan Pavelka       | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
-Oct 27 | --                   | Turing Game (online) |
-Nov 3  | Hanseo Yoo           | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
-Nov 10 | Diana Pavlenok       | Schick et al.: [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/pdf/2302.04761), 2023.  [Questions](Questions-Toolformer) |
-Nov 17 | no seminar           | Struggle for Freedom and Democracy Day | 
-Nov 24 | Roman Tomchik        | Sebastien Bubeck et al.: [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/pdf/2303.12712.pdf), 2023. **Chapters: 8, 9.3(Bias),10** [Questions](https://github.com/ufal/NPFL095/wiki/Questions-Sparks-of-AGI) |
-Dec 1  | Alina Haitota        | Elena Voita, Rico Sennrich, Ivan Titov: [The Bottom-up Evolution of Representations in the Transformer: A Study with Machine Translation and Language Modeling Objectives](https://arxiv.org/pdf/1909.01380v1.pdf), 2019. [Questions](questions-bottom-up-evolution). See also [a blog](https://lena-voita.github.io/posts/emnlp19_evolution.html). |
-Dec 8  | Rob Chiocchio        | Sennrich, Haddow, Birch: [Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909), 2015 [Questions](Questions-BPE) |
-Dec 15 | Benjamin Reeves      | Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU) |
-Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BLEURT: Learning Robust Metrics for Text Generation](https://aclanthology.org/2020.acl-main.704.pdf), 2020.  [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BLEURT) |
+Oct 5  |                   | startup meeting |
+Oct 12 | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
+Oct 19 |                   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
+Oct 26 |                   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
+Nov 2  |                   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
+Nov 9  |        |  |
+Nov 16 |        |  | 
+Nov 23 |        |  |
+Nov 30 |        |  |
+Dec 7  |        |  |
 
 ## Papers suggestions
 * Kishore Papineni, Salim Roukos, Todd Ward, and Wei-Jing Zhu: [BLEU: a Method for Automatic Evaluation of Machine Translation](http://www.aclweb.org/anthology/P02-1040.pdf), ACL 2002. [Questions](Questions-BLEU)
@@ -38,10 +35,7 @@ Jan 5  | Kornelia Skorupinska | Thibault Sellam, Dipanjan Das, Ankur Parikh: [BL
 Add your suggestions here
 
 ### NN
-* [TranformerXL](https://arxiv.org/pdf/1901.02860.pdf) ([blog](https://www.lyrn.ai/2019/01/16/transformer-xl-sota-language-model/))
 * [Why Self-attention?](https://aclweb.org/anthology/D18-1458)
-* [Insertion Transformer](https://arxiv.org/pdf/1902.03249.pdf)
-* [Music Transformer](https://arxiv.org/pdf/1809.04281.pdf)
 * [Sequence-Level Knowledge Distillation](https://arxiv.org/pdf/1606.07947.pdf)
 * Goodfellow I. et al.: [Generative Adversarial Networks](https://arxiv.org/pdf/1406.2661.pdf)
 * [Neural Machine Translation with Byte-Level Subwords](https://arxiv.org/pdf/1909.03341.pdf)
@@ -56,5 +50,5 @@ Add your suggestions here
 
 * Zhang et al.: [Multimodal Chain-of-Thought Reasoning in Language Models](https://arxiv.org/abs/2302.00923)
 
-See also papers covered in [[Past semesters]], especially those on structured prediction (M. Collins et al., A.McCallum et al., J. Lafferty et al.).
+See also papers covered in [[Past semesters]].
 Unless otherwise stated, teaching materials for this course (all content on this wiki) are available under CC BY-SA 4.0.
