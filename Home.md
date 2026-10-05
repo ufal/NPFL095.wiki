@@ -8,7 +8,7 @@ Monday, 16:00-17:30, S1
 
 date   | **speaker**       | **paper** |
 -------|-------------------|-----------|
-Oct 5  |                   | startup meeting |
+Oct 5  |                   | startup meeting, announce [Turing Game](https://github.com/ufal/NPFL095/wiki/Turing-Game) |
 Oct 12 | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
 Oct 19 |                   | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
 Oct 26 |                   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
