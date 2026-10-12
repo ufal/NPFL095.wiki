@@ -16,7 +16,7 @@ Nov 2  |                   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina 
 Nov 9  |        |  |
 Nov 16 |        |  | 
 Nov 23 |Tomas Horych |  |
-Nov 30 |        |  |
+Nov 30 |Aeirya Mohammadi |  |
 Dec 7  |        |  |
 
 ## Papers suggestions
