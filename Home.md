@@ -15,7 +15,7 @@ Oct 26 | Antonín Otmar | Ashish Vaswani et al.: [Attention Is All You Need (The
 Nov 2  |                   | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 9  |        |  |
 Nov 16 |        |  | 
-Nov 23 |        |  |
+Nov 23 |Tomas Horych |  |
 Nov 30 |        |  |
 Dec 7  |        |  |
 
