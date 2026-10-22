@@ -15,7 +15,7 @@ Oct 26 | Martin Popel   | Ashish Vaswani et al.: [Attention Is All You Need (The
 Nov 2  |     | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT)|
 Nov 9  | Karel Podzimek |  |
 Nov 16 |  | Turing Game (no class, homework) | 
-Nov 23 | Tomas Horych |  |
+Nov 23 | Tomas Horych | DeepSeek-AI: [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) |
 Nov 30 | Aeirya Mohammadi |  |
 Dec 7  | Antonín Otmar |  |
 Dec 14 |  |  |
