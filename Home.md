@@ -12,7 +12,7 @@ Oct 5  |                   | startup meeting, announce [Turing Game](https://git
 Oct 12 | Martin Popel      | Sravana Reddy, Kevin Knight: [What We Know About The Voynich Manuscript](https://www.aclweb.org/anthology/W11-1511), ACL 2011. |
 Oct 19 | Maksym Khavil  | Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean: [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), ICLR 2013. [Questions](https://github.com/ufal/NPFL095/wiki/questions-word2vec) |
 Oct 26 | Martin Popel   | Ashish Vaswani et al.: [Attention Is All You Need (The Transformer paper)](https://arxiv.org/pdf/1706.03762.pdf) ([blog](https://jalammar.github.io/illustrated-transformer/)), NIPS 2017.  [Questions](https://github.com/ufal/NPFL095/wiki/questions-transformer) [Video](https://www.youtube.com/watch?v=ec9IQMiJBhs)|
-Nov 2  | Martin Popel | Transformer cont.|
+Nov 2  | Martin Popel | Transformer cont., optional reading: [A key to the Voynich Manuscript](https://pure.mpg.de/rest/items/item_3644902_2/component/file_3644903/content), 2025.|
 Nov 9  | Karel Podzimek | P. Perrier, D. J. Ostry, R. Laboissièr: [The Equilibrium Point Hypothesis and Its Application to Speech Motor Control](https://doi.org/10.1044/jshr.3902.365), JSHR 1996. [Questions](Questions-EPH-Speech) |
 Nov 16 |  | Turing Game (no class, homework) | 
 Nov 23 | Martin Popel | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT) |
