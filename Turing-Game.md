@@ -6,7 +6,7 @@ I plan to publish all the questions, answers and guesses (with your real names p
 
 # Phase 1: Questions
 
-In Phase 1 of the Turing game, you should come up with 1-3 questions, which you think could tell apart humans and machines (i.e. LLMs).
+In Phase 1 of the Turing game, you should come up with 3 questions, which you think could tell apart humans and machines (i.e. LLMs).
 For example "_How many 'r' characters are in the word 'strawberry'?_"
 The rules are:
 - The question (and expected answer) should be in English (although you can ask about any other natural language).
