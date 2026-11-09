@@ -12,6 +12,7 @@ The rules are:
 - The question (and expected answer) should be in English (although you can ask about any other natural language).
 - The answer should not require knowledge available only to us (e.g. the color of walls in S1).
 - The question should not require answers longer than say two paragraphs.
+- The question should be text-only (no images, no video, no [invisible characters for prompt injection](https://arxiv.org/pdf/2603.00164)).
 
 You should also specify
 - which LLM model,
