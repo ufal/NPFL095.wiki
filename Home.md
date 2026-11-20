@@ -17,7 +17,8 @@ Nov 9  | Karel Podzimek | P. Perrier, D. J. Ostry, R. Laboissièr: [The Equilibr
 Nov 16 |  | Turing Game (no class, homework) | 
 Nov 23 | Martin Popel | Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova: [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf), 2018. [Questions](https://github.com/ufal/NPFL095/wiki/Questions-BERT) |
 Nov 30 | Aeirya Mohammadi | Sina Ahmadi, Antonios Anastasopoulos: [Script Normalization for Unconventional Writing of Under-Resourced Languages in Bilingual Communities](https://aclanthology.org/2023.acl-long.809.pdf), ACL 2023. |
-Dec 7  | Antonín Otmar | |
+Dec 7  | Antonín Otmar | LeCunn et al [Proving and Improving the Platonic
+Representation Hypothesis with JEPAs](https://arxiv.org/pdf/2610.39302) |
 Dec 14 | Tomas Horych | DeepSeek-AI: [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) Pages 1-11 + Appendices A.3 and B.5|
 Jan 4  | Martin Popel | Turing Game results |
 
