@@ -4,12 +4,17 @@
 
 3. Describe in natural language the following terms in Lₘ(f) = E_(z,z')~πₘ l(f(gₘ(z)), f(gₘ(z'))) + Ω(f) and the intuitive meaning behind the equation.
 
-E(z,z')~π = 
-(z,z') = 
-gₘ(z) = 
-f(gₘ(z)) = 
-l(?,?) = 
-Ω(f) = 
+E(z,z')~π = ?
+
+(z,z') = ?
+
+gₘ(z) = ?
+
+f(gₘ(z)) = ?
+
+l(?,?) = ?
+
+Ω(f) = ?
 
 4. How did good view JEPA compare with next token prediction on the WIT-1024 platonic represenation hypothesis benchmark? How did bad view JEPA compare with them?
 
