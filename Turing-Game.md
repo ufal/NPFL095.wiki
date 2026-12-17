@@ -2,7 +2,7 @@ _Can you tell apart humans and "machines" (modern LLMs) even in a single-turn di
 
 ***
 This should be a fun game inspired by the [Turing Test](https://en.wikipedia.org/wiki/Turing_test).
-I plan to publish all the questions, answers and guesses (with your real names pseudonymized with chemical nicknames), so don't enter any secrete/sensitive information.
+I plan to publish all the questions, answers and guesses (with your real names pseudonymized with chemical nicknames), so don't enter any secret/sensitive information.
 
 # Phase 1: Questions
 
